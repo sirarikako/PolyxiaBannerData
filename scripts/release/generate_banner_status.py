@@ -318,12 +318,135 @@ def table(root, game, rows):
     return "\n".join(result)
 
 
+PERMANENT_POOLS = {"beginner", "standard"}
+OPEN_ENDED_POOLS = PERMANENT_POOLS | {"collab_character", "collab_light_cone"}
+COMPLETENESS_FIELDS = (
+    "itemId", "gachaTypes.raw", "gachaTypes.uigf", "gachaIds",
+    "featured.fiveStar", "featured.fourStar", "gameVersion", "phase",
+    "regions", "regions.startAt", "regions.endAt", "variant", "fatePointLimit",
+)
+
+
+def blank(value):
+    # 命定值 0 是合法值。
+    return value is None or value == [] or value == {} or (
+        isinstance(value, str) and not value.strip()
+    )
+
+
+def incomplete_codes(values):
+    return blank(values) or any(blank(value) for value in values)
+
+
+def missing_v1_fields(game, banner):
+    """返回单池欠缺项（字段、详情）；不改变发布校验。"""
+    missing = []
+    pool = banner.get("poolType")
+
+    def check(field, value, detail="未取得"):
+        if blank(value):
+            missing.append((field, detail))
+
+    types = banner.get("gachaTypes") or {}
+    for kind in ("raw", "uigf"):
+        if incomplete_codes(types.get(kind)):
+            missing.append((f"gachaTypes.{kind}", "未取得完整类型"))
+    if game == "starrail" and incomplete_codes(banner.get("gachaIds")):
+        missing.append(("gachaIds", "未取得完整官方卡池 ID"))
+    featured = banner.get("featured") or {}
+    for grade, stars in (("fiveStar", "五星"), ("fourStar", "四星")):
+        items = featured.get(grade)
+        # null 是未知；无固定 UP 的 [] 是有效值。
+        expected_nonempty = pool not in PERMANENT_POOLS and (
+            grade == "fiveStar" or pool not in {"chronicled", "collab_character", "collab_light_cone"}
+        )
+        if items is None or (expected_nonempty and items == []):
+            missing.append((f"featured.{grade}", f"{stars}名单未取得"))
+        for index, item in enumerate(items or [], 1):
+            names = item.get("names") or {}
+            name = names.get("zh-CN") or next(iter(names.values()), None) or f"第{index}项"
+            check("itemId", item.get("itemId"), f"{stars}：{name}")
+    if pool not in PERMANENT_POOLS:
+        check("gameVersion", banner.get("gameVersion"))
+        check("phase", banner.get("phase"))
+    regions = banner.get("regions") or []
+    if not any(region.get("server") == "cn_official" for region in regions):
+        missing.append(("regions", "国服官服时间记录未取得"))
+    for region in regions:
+        server = region.get("server") or "未知服务器"
+        check("regions.startAt", region.get("startAt"), server)
+        if pool not in OPEN_ENDED_POOLS:
+            check("regions.endAt", region.get("endAt"), server)
+    if game == "genshin" and pool == "chronicled":
+        check("variant", banner.get("variant"))
+    if game == "genshin" and pool in {"weapon_event", "chronicled"}:
+        check("fatePointLimit", banner.get("fatePointLimit"))
+    return missing
+
+
+def markdown_row(parts):
+    return "| " + " | ".join(str(part).replace("|", "\\|").replace("\n", " ").replace("\r", " ")
+                              for part in parts) + " |"
+
+
+def completeness_section(root):
+    """检查全部正式 V1，包括不按版本列出的常驻、新手池。"""
+    lines = ["## V1 数据完整性检查", "",
+             "仅检查当前正式 V1 的待补字段，不代表发布失败；候选及公告的中间空值不计入。"
+             "统计按欠缺项出现次数计，同一物品在不同卡池缺失时分别记录。", ""]
+    counts = {}
+    details = []
+    for game, title in GAMES.items():
+        path = root / f"public/v1/{game}.json"
+        banners = read_json(path).get("banners", [])
+        field_counts = defaultdict(int)
+        affected = 0
+        for banner in banners:
+            missing = missing_v1_fields(game, banner)
+            if not missing:
+                continue
+            affected += 1
+            for field, _ in missing:
+                field_counts[field] += 1
+            name = (banner.get("names") or {}).get("zh-CN") or "—"
+            details.append(markdown_row([
+                title, banner.get("gameVersion") or "—", banner.get("phase") or "—",
+                path_link(root, path, banner.get("id") or "未知 ID"), name,
+                "；".join(f"`{field}`：{detail}" for field, detail in missing),
+            ]))
+        counts[game] = (len(banners), affected, field_counts)
+    lines.extend(["| 游戏 | 检查卡池数 | 欠缺卡池数 | 欠缺项数 |",
+                  "| --- | ---: | ---: | ---: |"])
+    for game, title in GAMES.items():
+        total, affected, field_counts = counts[game]
+        lines.append(markdown_row([title, total, affected, sum(field_counts.values())]))
+    lines.extend(["", "| 欠缺字段 | 原神 | 星铁 |", "| --- | ---: | ---: |"])
+    for field in COMPLETENESS_FIELDS:
+        values = []
+        for game in GAMES:
+            applicable = not (game == "genshin" and field == "gachaIds" or
+                              game == "starrail" and field in {"variant", "fatePointLimit"})
+            values.append(counts[game][2][field] if applicable else "不适用")
+        lines.append(markdown_row([f"`{field}`", *values]))
+    lines.append("")
+    if details:
+        lines.extend(["### 欠缺明细", "",
+                      "| 游戏 | 版本 | 期 | 卡池 ID | 卡池名称 | 欠缺字段及详情 |",
+                      "| --- | --- | --- | --- | --- | --- |", *details, ""])
+    else:
+        lines.extend(["✅ 未发现需要补齐的 V1 字段。", ""])
+    lines.extend(["常驻、新手池不检查版本和期数；常驻、新手及长期联动池允许结束时间为空；"
+                  "无固定 UP 的空数组、命定值 0、可选图片与未核实翻译不视为欠缺。", ""])
+    return lines
+
+
 def render(root):
     lines = ["# 公告识别与卡池数据状态一览", "",
              "本报告由独立只读程序根据仓库已保存的结构化 JSON 自动生成，不抓取公告、不执行 OCR、不修改候选或 V1。", "",
              "✅ 表示当前仓库有对应解析结果；— 表示未见保存的结构化记录（不等于官方未发布公告）。",
              "数字可以点击查看对应 JSON 或目录；候选是组装结果，V1 是正式数据。", "",
              "同版本按期展示，尚未匹配期数的公告标记为待归期；历史版本缺少阶段记录不自动报错。", ""]
+    lines.extend(completeness_section(root))
     for game, title in GAMES.items():
         groups = collect(root, game)
         ordered = sorted(groups.items(), key=sort_key, reverse=True)
