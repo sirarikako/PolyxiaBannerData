@@ -21035,9 +21035,417 @@
       "gachaIds": [
         "3144"
       ]
+    },
+    {
+      "gameVersion": "4.7",
+      "phase": 2,
+      "category": "character",
+      "poolType": "character_event",
+      "names": {
+        "zh-CN": "铭心之萃•丹恒•饮月"
+      },
+      "gachaTypes": {
+        "raw": [
+          "11"
+        ],
+        "uigf": [
+          "11"
+        ]
+      },
+      "featured": {
+        "fiveStar": [
+          {
+            "itemId": "1213",
+            "type": "character",
+            "names": {
+              "zh-CN": "丹恒•饮月"
+            }
+          }
+        ],
+        "fourStar": [
+          {
+            "itemId": "1009",
+            "type": "character",
+            "names": {
+              "zh-CN": "艾丝妲"
+            }
+          },
+          {
+            "itemId": "1110",
+            "type": "character",
+            "names": {
+              "zh-CN": "玲可"
+            }
+          },
+          {
+            "itemId": "1207",
+            "type": "character",
+            "names": {
+              "zh-CN": "驭空"
+            }
+          }
+        ]
+      },
+      "regions": [
+        {
+          "server": "cn_official",
+          "startAt": "2026-12-02T12:00:00+08:00",
+          "endAt": "2026-12-22T15:00:00+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/sr/article/79878794"
+        }
+      ],
+      "id": "hsr-000287",
+      "gachaIds": [
+        "2147"
+      ]
+    },
+    {
+      "gameVersion": "4.7",
+      "phase": 2,
+      "category": "character",
+      "poolType": "character_event",
+      "names": {
+        "zh-CN": "铭心之萃•景元"
+      },
+      "gachaTypes": {
+        "raw": [
+          "11"
+        ],
+        "uigf": [
+          "11"
+        ]
+      },
+      "featured": {
+        "fiveStar": [
+          {
+            "itemId": "1204",
+            "type": "character",
+            "names": {
+              "zh-CN": "景元"
+            }
+          }
+        ],
+        "fourStar": [
+          {
+            "itemId": "1009",
+            "type": "character",
+            "names": {
+              "zh-CN": "艾丝妲"
+            }
+          },
+          {
+            "itemId": "1110",
+            "type": "character",
+            "names": {
+              "zh-CN": "玲可"
+            }
+          },
+          {
+            "itemId": "1207",
+            "type": "character",
+            "names": {
+              "zh-CN": "驭空"
+            }
+          }
+        ]
+      },
+      "regions": [
+        {
+          "server": "cn_official",
+          "startAt": "2026-12-02T12:00:00+08:00",
+          "endAt": "2026-12-22T15:00:00+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/sr/article/79878794"
+        }
+      ],
+      "id": "hsr-000288",
+      "gachaIds": [
+        "2148"
+      ]
+    },
+    {
+      "gameVersion": "4.7",
+      "phase": 2,
+      "category": "character",
+      "poolType": "character_event",
+      "names": {
+        "zh-CN": "铭心之萃•黄泉"
+      },
+      "gachaTypes": {
+        "raw": [
+          "11"
+        ],
+        "uigf": [
+          "11"
+        ]
+      },
+      "featured": {
+        "fiveStar": [
+          {
+            "itemId": "1308",
+            "type": "character",
+            "names": {
+              "zh-CN": "黄泉"
+            }
+          }
+        ],
+        "fourStar": [
+          {
+            "itemId": "1009",
+            "type": "character",
+            "names": {
+              "zh-CN": "艾丝妲"
+            }
+          },
+          {
+            "itemId": "1110",
+            "type": "character",
+            "names": {
+              "zh-CN": "玲可"
+            }
+          },
+          {
+            "itemId": "1207",
+            "type": "character",
+            "names": {
+              "zh-CN": "驭空"
+            }
+          }
+        ]
+      },
+      "regions": [
+        {
+          "server": "cn_official",
+          "startAt": "2026-12-02T12:00:00+08:00",
+          "endAt": "2026-12-22T15:00:00+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/sr/article/79878794"
+        }
+      ],
+      "id": "hsr-000289",
+      "gachaIds": [
+        "2146"
+      ]
+    },
+    {
+      "gameVersion": "4.7",
+      "phase": 2,
+      "category": "light_cone",
+      "poolType": "light_cone_event",
+      "names": {
+        "zh-CN": "真意之汇•拂晓之前"
+      },
+      "gachaTypes": {
+        "raw": [
+          "12"
+        ],
+        "uigf": [
+          "12"
+        ]
+      },
+      "featured": {
+        "fiveStar": [
+          {
+            "itemId": "23010",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "拂晓之前"
+            }
+          }
+        ],
+        "fourStar": [
+          {
+            "itemId": "21016",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "宇宙市场趋势"
+            }
+          },
+          {
+            "itemId": "21020",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "天才们的休憩"
+            }
+          },
+          {
+            "itemId": "21047",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "黑夜如影随行"
+            }
+          }
+        ]
+      },
+      "regions": [
+        {
+          "server": "cn_official",
+          "startAt": "2026-12-02T12:00:00+08:00",
+          "endAt": "2026-12-22T15:00:00+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/sr/article/79878794"
+        }
+      ],
+      "id": "hsr-000290",
+      "gachaIds": [
+        "3148"
+      ]
+    },
+    {
+      "gameVersion": "4.7",
+      "phase": 2,
+      "category": "light_cone",
+      "poolType": "light_cone_event",
+      "names": {
+        "zh-CN": "真意之汇•比阳光更明亮的"
+      },
+      "gachaTypes": {
+        "raw": [
+          "12"
+        ],
+        "uigf": [
+          "12"
+        ]
+      },
+      "featured": {
+        "fiveStar": [
+          {
+            "itemId": "23015",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "比阳光更明亮的"
+            }
+          }
+        ],
+        "fourStar": [
+          {
+            "itemId": "21016",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "宇宙市场趋势"
+            }
+          },
+          {
+            "itemId": "21020",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "天才们的休憩"
+            }
+          },
+          {
+            "itemId": "21047",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "黑夜如影随行"
+            }
+          }
+        ]
+      },
+      "regions": [
+        {
+          "server": "cn_official",
+          "startAt": "2026-12-02T12:00:00+08:00",
+          "endAt": "2026-12-22T15:00:00+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/sr/article/79878794"
+        }
+      ],
+      "id": "hsr-000291",
+      "gachaIds": [
+        "3147"
+      ]
+    },
+    {
+      "gameVersion": "4.7",
+      "phase": 2,
+      "category": "light_cone",
+      "poolType": "light_cone_event",
+      "names": {
+        "zh-CN": "真意之汇•行于流逝的岸"
+      },
+      "gachaTypes": {
+        "raw": [
+          "12"
+        ],
+        "uigf": [
+          "12"
+        ]
+      },
+      "featured": {
+        "fiveStar": [
+          {
+            "itemId": "23024",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "行于流逝的岸"
+            }
+          }
+        ],
+        "fourStar": [
+          {
+            "itemId": "21016",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "宇宙市场趋势"
+            }
+          },
+          {
+            "itemId": "21020",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "天才们的休憩"
+            }
+          },
+          {
+            "itemId": "21047",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "黑夜如影随行"
+            }
+          }
+        ]
+      },
+      "regions": [
+        {
+          "server": "cn_official",
+          "startAt": "2026-12-02T12:00:00+08:00",
+          "endAt": "2026-12-22T15:00:00+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/sr/article/79878794"
+        }
+      ],
+      "id": "hsr-000292",
+      "gachaIds": [
+        "3146"
+      ]
     }
   ],
   "game": "starrail",
-  "generatedAt": "2026-11-15T00:08:47+08:00",
+  "generatedAt": "2026-12-01T14:20:28+08:00",
   "schemaVersion": 1
 }
