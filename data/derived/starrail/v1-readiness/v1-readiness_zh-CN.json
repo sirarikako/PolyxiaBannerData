@@ -1,8 +1,8 @@
 {
   "format": "starrail-v1-readiness-v1",
-  "count": 12,
-  "ready": 0,
-  "alreadyPublished": 12,
+  "count": 20,
+  "ready": 6,
+  "alreadyPublished": 14,
   "unparsedNotices": [],
   "rows": [
     {
@@ -997,6 +997,670 @@
           {
             "provider": "miyoushe",
             "url": "https://www.miyoushe.com/sr/article/79466344"
+          }
+        ]
+      }
+    },
+    {
+      "format": "starrail-v1-candidate-zh-CN-v1",
+      "game": "starrail",
+      "locale": "zh-CN",
+      "version": "4.7",
+      "phase": 2,
+      "poolType": "character_event",
+      "bannerName": "愚戏众星",
+      "sourceKey": "79878794-191121ca4dfe",
+      "status": "already_published",
+      "issues": [],
+      "publishedDifferences": [],
+      "existingId": "hsr-000279",
+      "sources": [
+        "data/derived/starrail/warp-notices/warp-notice_zh-CN_79878794.json"
+      ],
+      "manualFilled": [],
+      "manualRecovery": false,
+      "v1Draft": {
+        "gameVersion": "4.7",
+        "phase": 2,
+        "category": "character",
+        "poolType": "character_event",
+        "names": {
+          "zh-CN": "愚戏众星"
+        },
+        "gachaTypes": {
+          "raw": [
+            "11"
+          ],
+          "uigf": [
+            "11"
+          ]
+        },
+        "featured": {
+          "fiveStar": [
+            {
+              "itemId": "1511",
+              "type": "character",
+              "names": {
+                "zh-CN": "星神★阿哈"
+              }
+            }
+          ],
+          "fourStar": [
+            {
+              "itemId": "1009",
+              "type": "character",
+              "names": {
+                "zh-CN": "艾丝妲"
+              }
+            },
+            {
+              "itemId": "1110",
+              "type": "character",
+              "names": {
+                "zh-CN": "玲可"
+              }
+            },
+            {
+              "itemId": "1207",
+              "type": "character",
+              "names": {
+                "zh-CN": "驭空"
+              }
+            }
+          ]
+        },
+        "regions": [
+          {
+            "server": "cn_official",
+            "startAt": "2026-11-11T06:00:00+08:00",
+            "endAt": "2026-12-22T15:00:00+08:00"
+          }
+        ],
+        "sources": [
+          {
+            "provider": "miyoushe",
+            "url": "https://www.miyoushe.com/sr/article/79878794"
+          }
+        ]
+      }
+    },
+    {
+      "format": "starrail-v1-candidate-zh-CN-v1",
+      "game": "starrail",
+      "locale": "zh-CN",
+      "version": "4.7",
+      "phase": 2,
+      "poolType": "character_event",
+      "bannerName": "铭心之萃•丹恒•饮月",
+      "sourceKey": "79878794-79ca3dbea64c",
+      "status": "ready_candidate",
+      "issues": [],
+      "publishedDifferences": [],
+      "existingId": null,
+      "sources": [
+        "data/derived/starrail/warp-notices/warp-notice_zh-CN_79878794.json"
+      ],
+      "manualFilled": [],
+      "manualRecovery": false,
+      "v1Draft": {
+        "gameVersion": "4.7",
+        "phase": 2,
+        "category": "character",
+        "poolType": "character_event",
+        "names": {
+          "zh-CN": "铭心之萃•丹恒•饮月"
+        },
+        "gachaTypes": {
+          "raw": [
+            "11"
+          ],
+          "uigf": [
+            "11"
+          ]
+        },
+        "featured": {
+          "fiveStar": [
+            {
+              "itemId": "1213",
+              "type": "character",
+              "names": {
+                "zh-CN": "丹恒•饮月"
+              }
+            }
+          ],
+          "fourStar": [
+            {
+              "itemId": "1009",
+              "type": "character",
+              "names": {
+                "zh-CN": "艾丝妲"
+              }
+            },
+            {
+              "itemId": "1110",
+              "type": "character",
+              "names": {
+                "zh-CN": "玲可"
+              }
+            },
+            {
+              "itemId": "1207",
+              "type": "character",
+              "names": {
+                "zh-CN": "驭空"
+              }
+            }
+          ]
+        },
+        "regions": [
+          {
+            "server": "cn_official",
+            "startAt": "2026-12-02T12:00:00+08:00",
+            "endAt": "2026-12-22T15:00:00+08:00"
+          }
+        ],
+        "sources": [
+          {
+            "provider": "miyoushe",
+            "url": "https://www.miyoushe.com/sr/article/79878794"
+          }
+        ]
+      }
+    },
+    {
+      "format": "starrail-v1-candidate-zh-CN-v1",
+      "game": "starrail",
+      "locale": "zh-CN",
+      "version": "4.7",
+      "phase": 2,
+      "poolType": "character_event",
+      "bannerName": "铭心之萃•景元",
+      "sourceKey": "79878794-5e8822e0c367",
+      "status": "ready_candidate",
+      "issues": [],
+      "publishedDifferences": [],
+      "existingId": null,
+      "sources": [
+        "data/derived/starrail/warp-notices/warp-notice_zh-CN_79878794.json"
+      ],
+      "manualFilled": [],
+      "manualRecovery": false,
+      "v1Draft": {
+        "gameVersion": "4.7",
+        "phase": 2,
+        "category": "character",
+        "poolType": "character_event",
+        "names": {
+          "zh-CN": "铭心之萃•景元"
+        },
+        "gachaTypes": {
+          "raw": [
+            "11"
+          ],
+          "uigf": [
+            "11"
+          ]
+        },
+        "featured": {
+          "fiveStar": [
+            {
+              "itemId": "1204",
+              "type": "character",
+              "names": {
+                "zh-CN": "景元"
+              }
+            }
+          ],
+          "fourStar": [
+            {
+              "itemId": "1009",
+              "type": "character",
+              "names": {
+                "zh-CN": "艾丝妲"
+              }
+            },
+            {
+              "itemId": "1110",
+              "type": "character",
+              "names": {
+                "zh-CN": "玲可"
+              }
+            },
+            {
+              "itemId": "1207",
+              "type": "character",
+              "names": {
+                "zh-CN": "驭空"
+              }
+            }
+          ]
+        },
+        "regions": [
+          {
+            "server": "cn_official",
+            "startAt": "2026-12-02T12:00:00+08:00",
+            "endAt": "2026-12-22T15:00:00+08:00"
+          }
+        ],
+        "sources": [
+          {
+            "provider": "miyoushe",
+            "url": "https://www.miyoushe.com/sr/article/79878794"
+          }
+        ]
+      }
+    },
+    {
+      "format": "starrail-v1-candidate-zh-CN-v1",
+      "game": "starrail",
+      "locale": "zh-CN",
+      "version": "4.7",
+      "phase": 2,
+      "poolType": "character_event",
+      "bannerName": "铭心之萃•黄泉",
+      "sourceKey": "79878794-2786eb98eaf3",
+      "status": "ready_candidate",
+      "issues": [],
+      "publishedDifferences": [],
+      "existingId": null,
+      "sources": [
+        "data/derived/starrail/warp-notices/warp-notice_zh-CN_79878794.json"
+      ],
+      "manualFilled": [],
+      "manualRecovery": false,
+      "v1Draft": {
+        "gameVersion": "4.7",
+        "phase": 2,
+        "category": "character",
+        "poolType": "character_event",
+        "names": {
+          "zh-CN": "铭心之萃•黄泉"
+        },
+        "gachaTypes": {
+          "raw": [
+            "11"
+          ],
+          "uigf": [
+            "11"
+          ]
+        },
+        "featured": {
+          "fiveStar": [
+            {
+              "itemId": "1308",
+              "type": "character",
+              "names": {
+                "zh-CN": "黄泉"
+              }
+            }
+          ],
+          "fourStar": [
+            {
+              "itemId": "1009",
+              "type": "character",
+              "names": {
+                "zh-CN": "艾丝妲"
+              }
+            },
+            {
+              "itemId": "1110",
+              "type": "character",
+              "names": {
+                "zh-CN": "玲可"
+              }
+            },
+            {
+              "itemId": "1207",
+              "type": "character",
+              "names": {
+                "zh-CN": "驭空"
+              }
+            }
+          ]
+        },
+        "regions": [
+          {
+            "server": "cn_official",
+            "startAt": "2026-12-02T12:00:00+08:00",
+            "endAt": "2026-12-22T15:00:00+08:00"
+          }
+        ],
+        "sources": [
+          {
+            "provider": "miyoushe",
+            "url": "https://www.miyoushe.com/sr/article/79878794"
+          }
+        ]
+      }
+    },
+    {
+      "format": "starrail-v1-candidate-zh-CN-v1",
+      "game": "starrail",
+      "locale": "zh-CN",
+      "version": "4.7",
+      "phase": 2,
+      "poolType": "light_cone_event",
+      "bannerName": "流光定影•当第一声『阿哈』响起",
+      "sourceKey": "79878794-5ebc659e0e91",
+      "status": "already_published",
+      "issues": [],
+      "publishedDifferences": [],
+      "existingId": "hsr-000283",
+      "sources": [
+        "data/derived/starrail/warp-notices/warp-notice_zh-CN_79878794.json"
+      ],
+      "manualFilled": [],
+      "manualRecovery": false,
+      "v1Draft": {
+        "gameVersion": "4.7",
+        "phase": 2,
+        "category": "light_cone",
+        "poolType": "light_cone_event",
+        "names": {
+          "zh-CN": "流光定影•当第一声『阿哈』响起"
+        },
+        "gachaTypes": {
+          "raw": [
+            "12"
+          ],
+          "uigf": [
+            "12"
+          ]
+        },
+        "featured": {
+          "fiveStar": [
+            {
+              "itemId": "23065",
+              "type": "light_cone",
+              "names": {
+                "zh-CN": "当第一声『阿哈』响起"
+              }
+            }
+          ],
+          "fourStar": [
+            {
+              "itemId": "21016",
+              "type": "light_cone",
+              "names": {
+                "zh-CN": "宇宙市场趋势"
+              }
+            },
+            {
+              "itemId": "21020",
+              "type": "light_cone",
+              "names": {
+                "zh-CN": "天才们的休憩"
+              }
+            },
+            {
+              "itemId": "21047",
+              "type": "light_cone",
+              "names": {
+                "zh-CN": "黑夜如影随行"
+              }
+            }
+          ]
+        },
+        "regions": [
+          {
+            "server": "cn_official",
+            "startAt": "2026-11-11T06:00:00+08:00",
+            "endAt": "2026-12-22T15:00:00+08:00"
+          }
+        ],
+        "sources": [
+          {
+            "provider": "miyoushe",
+            "url": "https://www.miyoushe.com/sr/article/79878794"
+          }
+        ]
+      }
+    },
+    {
+      "format": "starrail-v1-candidate-zh-CN-v1",
+      "game": "starrail",
+      "locale": "zh-CN",
+      "version": "4.7",
+      "phase": 2,
+      "poolType": "light_cone_event",
+      "bannerName": "真意之汇•拂晓之前",
+      "sourceKey": "79878794-6d39addd39f9",
+      "status": "ready_candidate",
+      "issues": [],
+      "publishedDifferences": [],
+      "existingId": null,
+      "sources": [
+        "data/derived/starrail/warp-notices/warp-notice_zh-CN_79878794.json"
+      ],
+      "manualFilled": [],
+      "manualRecovery": false,
+      "v1Draft": {
+        "gameVersion": "4.7",
+        "phase": 2,
+        "category": "light_cone",
+        "poolType": "light_cone_event",
+        "names": {
+          "zh-CN": "真意之汇•拂晓之前"
+        },
+        "gachaTypes": {
+          "raw": [
+            "12"
+          ],
+          "uigf": [
+            "12"
+          ]
+        },
+        "featured": {
+          "fiveStar": [
+            {
+              "itemId": "23010",
+              "type": "light_cone",
+              "names": {
+                "zh-CN": "拂晓之前"
+              }
+            }
+          ],
+          "fourStar": [
+            {
+              "itemId": "21016",
+              "type": "light_cone",
+              "names": {
+                "zh-CN": "宇宙市场趋势"
+              }
+            },
+            {
+              "itemId": "21020",
+              "type": "light_cone",
+              "names": {
+                "zh-CN": "天才们的休憩"
+              }
+            },
+            {
+              "itemId": "21047",
+              "type": "light_cone",
+              "names": {
+                "zh-CN": "黑夜如影随行"
+              }
+            }
+          ]
+        },
+        "regions": [
+          {
+            "server": "cn_official",
+            "startAt": "2026-12-02T12:00:00+08:00",
+            "endAt": "2026-12-22T15:00:00+08:00"
+          }
+        ],
+        "sources": [
+          {
+            "provider": "miyoushe",
+            "url": "https://www.miyoushe.com/sr/article/79878794"
+          }
+        ]
+      }
+    },
+    {
+      "format": "starrail-v1-candidate-zh-CN-v1",
+      "game": "starrail",
+      "locale": "zh-CN",
+      "version": "4.7",
+      "phase": 2,
+      "poolType": "light_cone_event",
+      "bannerName": "真意之汇•比阳光更明亮的",
+      "sourceKey": "79878794-fcb3ac362f25",
+      "status": "ready_candidate",
+      "issues": [],
+      "publishedDifferences": [],
+      "existingId": null,
+      "sources": [
+        "data/derived/starrail/warp-notices/warp-notice_zh-CN_79878794.json"
+      ],
+      "manualFilled": [],
+      "manualRecovery": false,
+      "v1Draft": {
+        "gameVersion": "4.7",
+        "phase": 2,
+        "category": "light_cone",
+        "poolType": "light_cone_event",
+        "names": {
+          "zh-CN": "真意之汇•比阳光更明亮的"
+        },
+        "gachaTypes": {
+          "raw": [
+            "12"
+          ],
+          "uigf": [
+            "12"
+          ]
+        },
+        "featured": {
+          "fiveStar": [
+            {
+              "itemId": "23015",
+              "type": "light_cone",
+              "names": {
+                "zh-CN": "比阳光更明亮的"
+              }
+            }
+          ],
+          "fourStar": [
+            {
+              "itemId": "21016",
+              "type": "light_cone",
+              "names": {
+                "zh-CN": "宇宙市场趋势"
+              }
+            },
+            {
+              "itemId": "21020",
+              "type": "light_cone",
+              "names": {
+                "zh-CN": "天才们的休憩"
+              }
+            },
+            {
+              "itemId": "21047",
+              "type": "light_cone",
+              "names": {
+                "zh-CN": "黑夜如影随行"
+              }
+            }
+          ]
+        },
+        "regions": [
+          {
+            "server": "cn_official",
+            "startAt": "2026-12-02T12:00:00+08:00",
+            "endAt": "2026-12-22T15:00:00+08:00"
+          }
+        ],
+        "sources": [
+          {
+            "provider": "miyoushe",
+            "url": "https://www.miyoushe.com/sr/article/79878794"
+          }
+        ]
+      }
+    },
+    {
+      "format": "starrail-v1-candidate-zh-CN-v1",
+      "game": "starrail",
+      "locale": "zh-CN",
+      "version": "4.7",
+      "phase": 2,
+      "poolType": "light_cone_event",
+      "bannerName": "真意之汇•行于流逝的岸",
+      "sourceKey": "79878794-407a96f28125",
+      "status": "ready_candidate",
+      "issues": [],
+      "publishedDifferences": [],
+      "existingId": null,
+      "sources": [
+        "data/derived/starrail/warp-notices/warp-notice_zh-CN_79878794.json"
+      ],
+      "manualFilled": [],
+      "manualRecovery": false,
+      "v1Draft": {
+        "gameVersion": "4.7",
+        "phase": 2,
+        "category": "light_cone",
+        "poolType": "light_cone_event",
+        "names": {
+          "zh-CN": "真意之汇•行于流逝的岸"
+        },
+        "gachaTypes": {
+          "raw": [
+            "12"
+          ],
+          "uigf": [
+            "12"
+          ]
+        },
+        "featured": {
+          "fiveStar": [
+            {
+              "itemId": "23024",
+              "type": "light_cone",
+              "names": {
+                "zh-CN": "行于流逝的岸"
+              }
+            }
+          ],
+          "fourStar": [
+            {
+              "itemId": "21016",
+              "type": "light_cone",
+              "names": {
+                "zh-CN": "宇宙市场趋势"
+              }
+            },
+            {
+              "itemId": "21020",
+              "type": "light_cone",
+              "names": {
+                "zh-CN": "天才们的休憩"
+              }
+            },
+            {
+              "itemId": "21047",
+              "type": "light_cone",
+              "names": {
+                "zh-CN": "黑夜如影随行"
+              }
+            }
+          ]
+        },
+        "regions": [
+          {
+            "server": "cn_official",
+            "startAt": "2026-12-02T12:00:00+08:00",
+            "endAt": "2026-12-22T15:00:00+08:00"
+          }
+        ],
+        "sources": [
+          {
+            "provider": "miyoushe",
+            "url": "https://www.miyoushe.com/sr/article/79878794"
           }
         ]
       }
