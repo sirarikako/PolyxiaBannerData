@@ -26,25 +26,25 @@
         "gacha_type": 11
       },
       {
-        "begin_time": "2026-11-11 06:30:00",
-        "end_time": "2026-12-02 11:59:00",
-        "gacha_id": "ac13f0c1bd2fffbfda77c5ebb5c279a65fffa12e",
+        "begin_time": "2026-12-02 12:00:00",
+        "end_time": "2026-12-22 15:00:00",
+        "gacha_id": "febbca1ce95177b94fbdccca354a7d0f7364590a",
         "gacha_label": "11_2",
         "gacha_name": "角色UP池",
         "gacha_type": 11
       },
       {
-        "begin_time": "2026-11-11 06:30:00",
-        "end_time": "2026-12-02 11:59:00",
-        "gacha_id": "86962b37d280d66aefb7592c0943cc0e02ca88d1",
+        "begin_time": "2026-12-02 12:00:00",
+        "end_time": "2026-12-22 15:00:00",
+        "gacha_id": "516792f0df55c1639be7b1b7531ec23cb858926b",
         "gacha_label": "11_3",
         "gacha_name": "角色UP池",
         "gacha_type": 11
       },
       {
-        "begin_time": "2026-11-11 06:30:00",
-        "end_time": "2026-12-02 11:59:00",
-        "gacha_id": "b2e875638a159acfe0fe7018e7fdee3beb66a5e5",
+        "begin_time": "2026-12-02 12:00:00",
+        "end_time": "2026-12-22 15:00:00",
+        "gacha_id": "72661d8dadec3d7d3a5b92b154ef797bc2382c2e",
         "gacha_label": "11_4",
         "gacha_name": "角色UP池",
         "gacha_type": 11
@@ -90,25 +90,25 @@
         "gacha_type": 12
       },
       {
-        "begin_time": "2026-11-11 06:30:00",
-        "end_time": "2026-12-02 11:59:00",
-        "gacha_id": "4180c1ad3f369f59f329cb859a1b24eb61d0e81c",
+        "begin_time": "2026-12-02 12:00:00",
+        "end_time": "2026-12-22 15:00:00",
+        "gacha_id": "cd072b9ddcd9a55c5616ae0bcff27a1b4d5d23ab",
         "gacha_label": "12_2",
         "gacha_name": "武器UP池",
         "gacha_type": 12
       },
       {
-        "begin_time": "2026-11-11 06:30:00",
-        "end_time": "2026-12-02 11:59:00",
-        "gacha_id": "ae3ca8204b0a88ac463ac60b4921e89d8d04e7b5",
+        "begin_time": "2026-12-02 12:00:00",
+        "end_time": "2026-12-22 15:00:00",
+        "gacha_id": "37daf8f81869b945d04889c8a650fba9551a8c37",
         "gacha_label": "12_3",
         "gacha_name": "武器UP池",
         "gacha_type": 12
       },
       {
-        "begin_time": "2026-11-11 06:30:00",
-        "end_time": "2026-12-02 11:59:00",
-        "gacha_id": "aeb0aab2c255c7193eb16be9195294cf850e247a",
+        "begin_time": "2026-12-02 12:00:00",
+        "end_time": "2026-12-22 15:00:00",
+        "gacha_id": "ef606936f6702dea210626535cc49747fd9a4036",
         "gacha_label": "12_4",
         "gacha_name": "武器UP池",
         "gacha_type": 12

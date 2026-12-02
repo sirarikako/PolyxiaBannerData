@@ -13,6 +13,19 @@
       "gachaType": 21,
       "title": "魔石赤染流光"
     },
+    "37daf8f81869b945d04889c8a650fba9551a8c37": {
+      "beginTime": "2026-12-02 12:00:00",
+      "detailChangedAt": "2026-12-02T12:29:23+08:00",
+      "detailFirstSeenAt": "2026-12-02T12:29:23+08:00",
+      "detailPath": "data/official/starrail/webstatic/details/37daf8f81869b945d04889c8a650fba9551a8c37.json",
+      "detailReadyAt": "2026-12-02T12:29:23+08:00",
+      "detailSha256": "f410dc44095402f3c8239122877cca8effb509752c1e280ff999e1c778483eb1",
+      "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hkrpg/prod_gf_cn/37daf8f81869b945d04889c8a650fba9551a8c37/zh-cn.json",
+      "endTime": "2026-12-22 15:00:00",
+      "firstSeenAt": "2026-12-02T12:29:23+08:00",
+      "gachaType": 12,
+      "title": "真意之汇 • 比阳光更明亮的"
+    },
     "4180c1ad3f369f59f329cb859a1b24eb61d0e81c": {
       "beginTime": "2026-11-11 06:30:00",
       "detailChangedAt": "2026-11-15T12:37:24+08:00",
@@ -25,6 +38,19 @@
       "firstSeenAt": "2026-11-15T12:37:24+08:00",
       "gachaType": 12,
       "title": "真意之汇 • 欢迎来到银河城"
+    },
+    "516792f0df55c1639be7b1b7531ec23cb858926b": {
+      "beginTime": "2026-12-02 12:00:00",
+      "detailChangedAt": "2026-12-02T12:29:23+08:00",
+      "detailFirstSeenAt": "2026-12-02T12:29:23+08:00",
+      "detailPath": "data/official/starrail/webstatic/details/516792f0df55c1639be7b1b7531ec23cb858926b.json",
+      "detailReadyAt": "2026-12-02T12:29:23+08:00",
+      "detailSha256": "fdb2cbbd522f90062ecabf60446b686747b89835a3b096fd4a9d503a5665a649",
+      "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hkrpg/prod_gf_cn/516792f0df55c1639be7b1b7531ec23cb858926b/zh-cn.json",
+      "endTime": "2026-12-22 15:00:00",
+      "firstSeenAt": "2026-12-02T12:29:23+08:00",
+      "gachaType": 11,
+      "title": "铭心之萃 • 丹恒•饮月"
     },
     "52c60c174a9e237b3df19f4bd78eacdfba776413": {
       "beginTime": "2026-07-24 12:00:00",
@@ -51,6 +77,19 @@
       "firstSeenAt": "2026-11-15T12:37:24+08:00",
       "gachaType": 2,
       "title": "始发跃迁"
+    },
+    "72661d8dadec3d7d3a5b92b154ef797bc2382c2e": {
+      "beginTime": "2026-12-02 12:00:00",
+      "detailChangedAt": "2026-12-02T12:29:23+08:00",
+      "detailFirstSeenAt": "2026-12-02T12:29:23+08:00",
+      "detailPath": "data/official/starrail/webstatic/details/72661d8dadec3d7d3a5b92b154ef797bc2382c2e.json",
+      "detailReadyAt": "2026-12-02T12:29:23+08:00",
+      "detailSha256": "78b03b89bc0b038d98729f47903ec8cf06ced8d39562d7be21f3a11c3e034c79",
+      "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hkrpg/prod_gf_cn/72661d8dadec3d7d3a5b92b154ef797bc2382c2e/zh-cn.json",
+      "endTime": "2026-12-22 15:00:00",
+      "firstSeenAt": "2026-12-02T12:29:23+08:00",
+      "gachaType": 11,
+      "title": "铭心之萃 • 景元"
     },
     "83396ce3b20bcf121862e3b66a33d28f6e945acc": {
       "beginTime": "2026-07-24 12:00:00",
@@ -195,6 +234,19 @@
       "gachaType": 11,
       "title": "铭心之萃 • 爻光"
     },
+    "cd072b9ddcd9a55c5616ae0bcff27a1b4d5d23ab": {
+      "beginTime": "2026-12-02 12:00:00",
+      "detailChangedAt": "2026-12-02T12:29:23+08:00",
+      "detailFirstSeenAt": "2026-12-02T12:29:23+08:00",
+      "detailPath": "data/official/starrail/webstatic/details/cd072b9ddcd9a55c5616ae0bcff27a1b4d5d23ab.json",
+      "detailReadyAt": "2026-12-02T12:29:23+08:00",
+      "detailSha256": "474c5e4ee9f76a39e04f2eac2b4cabea083eb9280caf74793284221a0f33042c",
+      "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hkrpg/prod_gf_cn/cd072b9ddcd9a55c5616ae0bcff27a1b4d5d23ab/zh-cn.json",
+      "endTime": "2026-12-22 15:00:00",
+      "firstSeenAt": "2026-12-02T12:29:23+08:00",
+      "gachaType": 12,
+      "title": "真意之汇 • 行于流逝的岸"
+    },
     "d2dff19a470b61250cbc68692e367dbf75edcd02": {
       "beginTime": "2026-11-11 06:30:00",
       "detailChangedAt": "2026-11-15T12:37:24+08:00",
@@ -233,13 +285,39 @@
       "firstSeenAt": "2026-11-15T12:37:24+08:00",
       "gachaType": 22,
       "title": "冬木赤影"
+    },
+    "ef606936f6702dea210626535cc49747fd9a4036": {
+      "beginTime": "2026-12-02 12:00:00",
+      "detailChangedAt": "2026-12-02T12:29:23+08:00",
+      "detailFirstSeenAt": "2026-12-02T12:29:23+08:00",
+      "detailPath": "data/official/starrail/webstatic/details/ef606936f6702dea210626535cc49747fd9a4036.json",
+      "detailReadyAt": "2026-12-02T12:29:23+08:00",
+      "detailSha256": "4335ce209797958df869c45e06e19e80d5c47db62450a1968fc7dcbf0013014e",
+      "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hkrpg/prod_gf_cn/ef606936f6702dea210626535cc49747fd9a4036/zh-cn.json",
+      "endTime": "2026-12-22 15:00:00",
+      "firstSeenAt": "2026-12-02T12:29:23+08:00",
+      "gachaType": 12,
+      "title": "真意之汇 • 拂晓之前"
+    },
+    "febbca1ce95177b94fbdccca354a7d0f7364590a": {
+      "beginTime": "2026-12-02 12:00:00",
+      "detailChangedAt": "2026-12-02T12:29:23+08:00",
+      "detailFirstSeenAt": "2026-12-02T12:29:23+08:00",
+      "detailPath": "data/official/starrail/webstatic/details/febbca1ce95177b94fbdccca354a7d0f7364590a.json",
+      "detailReadyAt": "2026-12-02T12:29:23+08:00",
+      "detailSha256": "a2fdeacc58ff2fec29dbba05007ed5232a71b1f071e6a27546fab06d86ae8ce4",
+      "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hkrpg/prod_gf_cn/febbca1ce95177b94fbdccca354a7d0f7364590a/zh-cn.json",
+      "endTime": "2026-12-22 15:00:00",
+      "firstSeenAt": "2026-12-02T12:29:23+08:00",
+      "gachaType": 11,
+      "title": "铭心之萃 • 黄泉"
     }
   },
   "format": "starrail-webstatic-checkpoint-v1",
   "list": {
-    "changedAt": "2026-11-15T12:37:24+08:00",
+    "changedAt": "2026-12-02T12:29:23+08:00",
     "firstSeenAt": "2026-11-15T12:37:24+08:00",
-    "sha256": "7ab69bdd557e00547e031db7f07e984b40e5c1bbefd3ff7da67b8723cf9fca85",
+    "sha256": "ebc7ae808d172036542bcd95290e745e3fcae4ac7696ff0db1bb57e68d38049e",
     "url": "https://operation-webstatic.mihoyo.com/gacha_info/hkrpg/prod_gf_cn/gacha/list.json"
   }
 }
