@@ -1,0 +1,95 @@
+{
+  "format": "genshin-wish-notice-v1",
+  "game": "genshin",
+  "locale": "zh-CN",
+  "noticeType": "wish_notice",
+  "bannerName": "极夜初晓时",
+  "officialWishType": "角色活动祈愿",
+  "poolType": "character_event",
+  "version": null,
+  "phase": null,
+  "variant": null,
+  "up": {
+    "fiveStarCharacters": [
+      {
+        "name": "安娜丝塔夏",
+        "title": "霜冕昭苏",
+        "element": "冰",
+        "rarity": 5,
+        "limited": true
+      }
+    ],
+    "fourStarCharacters": [
+      {
+        "name": "阿罗夏",
+        "title": "疾掠弋缇",
+        "element": "雷",
+        "rarity": 4,
+        "limited": null
+      },
+      {
+        "name": "莱依拉",
+        "title": "绮思晚星",
+        "element": "冰",
+        "rarity": 4,
+        "limited": null
+      },
+      {
+        "name": "砂糖",
+        "title": "无害甜度",
+        "element": "风",
+        "rarity": 4,
+        "limited": null
+      }
+    ],
+    "fiveStarWeapons": [],
+    "fourStarWeapons": []
+  },
+  "selectable": null,
+  "time": {
+    "startRaw": "7.3版本更新后",
+    "endRaw": "2027/01/05 17:59",
+    "startAt": null,
+    "endAt": "2027-01-05T17:59:00+08:00",
+    "startCondition": "after_version_update"
+  },
+  "rules": {
+    "limitedNotInStandard": true,
+    "characterEventPityShared": true,
+    "characterTrial": true
+  },
+  "imageUrls": [
+    "https://upload-bbs.miyoushe.com/upload/2026/12/11/75276539/fa16aa917420753f55fd8123a0a6678c_783665937358347177.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/11/75276539/100bfcd903192c821100422b990c4619_8794195625111885155.png"
+  ],
+  "source": {
+    "postId": "80247770",
+    "title": "「极夜初晓时」祈愿：「霜冕昭苏·安娜丝塔夏(冰)」概率UP！",
+    "url": "https://www.miyoushe.com/ys/article/80247770",
+    "publishedAt": "2026-12-14T12:00:21+08:00",
+    "updatedAt": "2026-12-14T17:02:55+08:00",
+    "rawFile": "data/announcements/genshin/zh-cn/miyoushe/posts/80247770.json",
+    "textSource": "html"
+  },
+  "review": {
+    "status": "pending_manual_review",
+    "warnings": [],
+    "note": "仅处理指定单篇祈愿公告；若提供临时图片目录则执行本地 OCR，并保留图片 SHA-256 作为证据；未访问其他文章、未匹配 itemId 或推断版本期数，不得直接发布到 v1"
+  },
+  "imageTimeRecognition": {
+    "status": "recognized_conditional",
+    "times": {
+      "startRaw": "7.3版本更新后",
+      "endRaw": "2027/01/05 17:59",
+      "startAt": null,
+      "endAt": "2027-01-05T17:59:00+08:00",
+      "startCondition": "after_version_update",
+      "imageUrl": "https://upload-bbs.miyoushe.com/upload/2026/12/11/75276539/100bfcd903192c821100422b990c4619_8794195625111885155.png",
+      "imageSha256": "c3785710e23fec4a390d1793a659007234442af70ab39c540fcfd9048b4bb79a",
+      "imageOrdinal": 2,
+      "method": "tesseract-chi_sim+eng"
+    },
+    "imageCount": 2,
+    "warnings": []
+  }
+}

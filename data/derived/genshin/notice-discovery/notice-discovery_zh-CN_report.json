@@ -2,27 +2,31 @@
   "format": "genshin-notice-discovery-report-v1",
   "game": "genshin",
   "locale": "zh-CN",
-  "startedAt": "2026-12-14T06:04:12+08:00",
+  "startedAt": "2026-12-14T17:06:50+08:00",
   "feeds": {
     "1": {
       "initialized": false,
       "pages": 1,
-      "newPosts": 0,
-      "matched": 0
+      "newPosts": 10,
+      "matched": 3
     },
     "3": {
       "initialized": false,
       "pages": 1,
-      "newPosts": 0,
+      "newPosts": 3,
       "matched": 0
     }
   },
-  "enqueued": 0,
-  "succeeded": [],
+  "enqueued": 3,
+  "succeeded": [
+    "80247768",
+    "80247769",
+    "80247770"
+  ],
   "failed": [],
   "reviewNeeded": [],
   "pendingCount": 0,
   "manualReviewCount": 0,
   "unrecognizedCount": 0,
-  "finishedAt": "2026-12-14T06:06:16+08:00"
+  "finishedAt": "2026-12-14T17:07:08+08:00"
 }

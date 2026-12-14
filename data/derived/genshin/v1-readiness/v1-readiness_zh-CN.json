@@ -6,11 +6,11 @@
   "counts": {
     "versionUpdateFiles": 11,
     "previewFiles": 20,
-    "noticeFiles": 67,
-    "evaluatedNotices": 67,
+    "noticeFiles": 70,
+    "evaluatedNotices": 70,
     "statuses": {
       "ready_candidate": 60,
-      "waiting": 7
+      "waiting": 10
     }
   },
   "sourceErrors": [],
@@ -2362,6 +2362,84 @@
         "opGachaType": 500
       },
       "candidateFile": "data/derived/genshin/v1-candidates/v1-candidate_zh-CN_79660855.json"
+    },
+    {
+      "postId": "80247768",
+      "sourceKey": "80247768",
+      "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247768.json",
+      "status": "waiting",
+      "issues": [
+        "unmatched_end_time"
+      ],
+      "warnings": [],
+      "version": null,
+      "phase": null,
+      "previewFile": null,
+      "versionUpdateFile": null,
+      "existingV1Id": null,
+      "manualDifferences": [],
+      "blockingDifferences": [],
+      "warningDifferences": [],
+      "manualFilled": [],
+      "manualMatched": [],
+      "manualFile": null,
+      "manualSourceKey": null,
+      "manualIdentity": null,
+      "manualEvidence": null,
+      "recoveredFromRaw": false,
+      "endTimeEvidence": "ocr"
+    },
+    {
+      "postId": "80247769",
+      "sourceKey": "80247769",
+      "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247769.json",
+      "status": "waiting",
+      "issues": [
+        "unmatched_end_time"
+      ],
+      "warnings": [],
+      "version": null,
+      "phase": null,
+      "previewFile": null,
+      "versionUpdateFile": null,
+      "existingV1Id": null,
+      "manualDifferences": [],
+      "blockingDifferences": [],
+      "warningDifferences": [],
+      "manualFilled": [],
+      "manualMatched": [],
+      "manualFile": null,
+      "manualSourceKey": null,
+      "manualIdentity": null,
+      "manualEvidence": null,
+      "recoveredFromRaw": false,
+      "endTimeEvidence": "ocr"
+    },
+    {
+      "postId": "80247770",
+      "sourceKey": "80247770",
+      "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247770.json",
+      "status": "waiting",
+      "issues": [
+        "unmatched_end_time"
+      ],
+      "warnings": [],
+      "version": null,
+      "phase": null,
+      "previewFile": null,
+      "versionUpdateFile": null,
+      "existingV1Id": null,
+      "manualDifferences": [],
+      "blockingDifferences": [],
+      "warningDifferences": [],
+      "manualFilled": [],
+      "manualMatched": [],
+      "manualFile": null,
+      "manualSourceKey": null,
+      "manualIdentity": null,
+      "manualEvidence": null,
+      "recoveredFromRaw": false,
+      "endTimeEvidence": "ocr"
     }
   ]
 }

@@ -1,0 +1,95 @@
+{
+  "format": "genshin-wish-notice-v1",
+  "game": "genshin",
+  "locale": "zh-CN",
+  "noticeType": "wish_notice",
+  "bannerName": "奉星执仪",
+  "officialWishType": "角色活动祈愿-2",
+  "poolType": "character_event_2",
+  "version": null,
+  "phase": null,
+  "variant": null,
+  "up": {
+    "fiveStarCharacters": [
+      {
+        "name": "达妮卡",
+        "title": "冬宫侍影",
+        "element": "雷",
+        "rarity": 5,
+        "limited": true
+      }
+    ],
+    "fourStarCharacters": [
+      {
+        "name": "阿罗夏",
+        "title": "疾掠弋缇",
+        "element": "雷",
+        "rarity": 4,
+        "limited": null
+      },
+      {
+        "name": "莱依拉",
+        "title": "绮思晚星",
+        "element": "冰",
+        "rarity": 4,
+        "limited": null
+      },
+      {
+        "name": "砂糖",
+        "title": "无害甜度",
+        "element": "风",
+        "rarity": 4,
+        "limited": null
+      }
+    ],
+    "fiveStarWeapons": [],
+    "fourStarWeapons": []
+  },
+  "selectable": null,
+  "time": {
+    "startRaw": "7.3版本更新后",
+    "endRaw": "2027/01/05 17:59",
+    "startAt": null,
+    "endAt": "2027-01-05T17:59:00+08:00",
+    "startCondition": "after_version_update"
+  },
+  "rules": {
+    "limitedNotInStandard": true,
+    "characterEventPityShared": true,
+    "characterTrial": true
+  },
+  "imageUrls": [
+    "https://upload-bbs.miyoushe.com/upload/2026/12/11/75276539/82892f045c59fcbd7fe9c8ad1e03a7f3_3283744113888013666.jpg",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/11/75276539/b76a993c5e291080ba04480fd29bda7f_2896692041108342000.png"
+  ],
+  "source": {
+    "postId": "80247769",
+    "title": "「奉星执仪」祈愿：「冬宫侍影·达妮卡(雷)」概率UP！",
+    "url": "https://www.miyoushe.com/ys/article/80247769",
+    "publishedAt": "2026-12-14T12:00:20+08:00",
+    "updatedAt": "2026-12-14T16:58:37+08:00",
+    "rawFile": "data/announcements/genshin/zh-cn/miyoushe/posts/80247769.json",
+    "textSource": "html"
+  },
+  "review": {
+    "status": "pending_manual_review",
+    "warnings": [],
+    "note": "仅处理指定单篇祈愿公告；若提供临时图片目录则执行本地 OCR，并保留图片 SHA-256 作为证据；未访问其他文章、未匹配 itemId 或推断版本期数，不得直接发布到 v1"
+  },
+  "imageTimeRecognition": {
+    "status": "recognized_conditional",
+    "times": {
+      "startRaw": "7.3版本更新后",
+      "endRaw": "2027/01/05 17:59",
+      "startAt": null,
+      "endAt": "2027-01-05T17:59:00+08:00",
+      "startCondition": "after_version_update",
+      "imageUrl": "https://upload-bbs.miyoushe.com/upload/2026/12/11/75276539/b76a993c5e291080ba04480fd29bda7f_2896692041108342000.png",
+      "imageSha256": "d31fc0eaf40f082b4b99e4cf1777ee8bd70de063fb1cdf281a5acb8eebc5feca",
+      "imageOrdinal": 2,
+      "method": "tesseract-chi_sim+eng"
+    },
+    "imageCount": 2,
+    "warnings": []
+  }
+}
