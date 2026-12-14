@@ -4832,6 +4832,42 @@
       "firstObservedAt": "2026-11-24T02:17:14+08:00",
       "kind": "wish_preview",
       "sourcePublishedAt": "2026-11-23T18:00:12+08:00"
+    },
+    "miyoushe:80247768": {
+      "availableFields": [
+        "bannerName",
+        "poolType",
+        "time",
+        "up"
+      ],
+      "file": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247768.json",
+      "firstObservedAt": "2026-12-14T17:59:56+08:00",
+      "kind": "wish_notice",
+      "sourcePublishedAt": "2026-12-14T12:00:19+08:00"
+    },
+    "miyoushe:80247769": {
+      "availableFields": [
+        "bannerName",
+        "poolType",
+        "time",
+        "up"
+      ],
+      "file": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247769.json",
+      "firstObservedAt": "2026-12-14T17:59:56+08:00",
+      "kind": "wish_notice",
+      "sourcePublishedAt": "2026-12-14T12:00:20+08:00"
+    },
+    "miyoushe:80247770": {
+      "availableFields": [
+        "bannerName",
+        "poolType",
+        "time",
+        "up"
+      ],
+      "file": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247770.json",
+      "firstObservedAt": "2026-12-14T17:59:56+08:00",
+      "kind": "wish_notice",
+      "sourcePublishedAt": "2026-12-14T12:00:21+08:00"
     }
   }
 }
