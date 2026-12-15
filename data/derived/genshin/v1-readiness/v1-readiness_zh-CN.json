@@ -5,7 +5,7 @@
   "policy": "按公告逐池匹配；关键人工差异阻断；普通差异在最终报告通知，不阻断发布",
   "counts": {
     "versionUpdateFiles": 11,
-    "previewFiles": 20,
+    "previewFiles": 21,
     "noticeFiles": 70,
     "evaluatedNotices": 70,
     "statuses": {
@@ -2369,12 +2369,12 @@
       "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247768.json",
       "status": "waiting",
       "issues": [
-        "unmatched_end_time"
+        "waiting_version_update"
       ],
       "warnings": [],
-      "version": null,
-      "phase": null,
-      "previewFile": null,
+      "version": "7.3",
+      "phase": 1,
+      "previewFile": "data/derived/genshin/wish-previews/wish-preview_zh-CN_7.3-phase-1.json",
       "versionUpdateFile": null,
       "existingV1Id": null,
       "manualDifferences": [],
@@ -2387,7 +2387,8 @@
       "manualIdentity": null,
       "manualEvidence": null,
       "recoveredFromRaw": false,
-      "endTimeEvidence": "ocr"
+      "endTimeEvidence": "ocr",
+      "manualAudits": []
     },
     {
       "postId": "80247769",
@@ -2395,12 +2396,12 @@
       "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247769.json",
       "status": "waiting",
       "issues": [
-        "unmatched_end_time"
+        "waiting_version_update"
       ],
       "warnings": [],
-      "version": null,
-      "phase": null,
-      "previewFile": null,
+      "version": "7.3",
+      "phase": 1,
+      "previewFile": "data/derived/genshin/wish-previews/wish-preview_zh-CN_7.3-phase-1.json",
       "versionUpdateFile": null,
       "existingV1Id": null,
       "manualDifferences": [],
@@ -2413,7 +2414,8 @@
       "manualIdentity": null,
       "manualEvidence": null,
       "recoveredFromRaw": false,
-      "endTimeEvidence": "ocr"
+      "endTimeEvidence": "ocr",
+      "manualAudits": []
     },
     {
       "postId": "80247770",
@@ -2421,12 +2423,12 @@
       "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247770.json",
       "status": "waiting",
       "issues": [
-        "unmatched_end_time"
+        "waiting_version_update"
       ],
       "warnings": [],
-      "version": null,
-      "phase": null,
-      "previewFile": null,
+      "version": "7.3",
+      "phase": 1,
+      "previewFile": "data/derived/genshin/wish-previews/wish-preview_zh-CN_7.3-phase-1.json",
       "versionUpdateFile": null,
       "existingV1Id": null,
       "manualDifferences": [],
@@ -2439,7 +2441,8 @@
       "manualIdentity": null,
       "manualEvidence": null,
       "recoveredFromRaw": false,
-      "endTimeEvidence": "ocr"
+      "endTimeEvidence": "ocr",
+      "manualAudits": []
     }
   ]
 }
