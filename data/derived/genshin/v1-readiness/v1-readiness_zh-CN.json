@@ -2370,7 +2370,6 @@
       "status": "ready_candidate",
       "issues": [],
       "warnings": [
-        "missing_item_ids",
         "conditional_start_time"
       ],
       "version": "7.3",
@@ -2413,10 +2412,6 @@
         "officialRaw": 302,
         "opGachaType": 302
       },
-      "missingItemNames": [
-        "春潮",
-        "银昼"
-      ],
       "candidateFile": "data/derived/genshin/v1-candidates/v1-candidate_zh-CN_80247768.json"
     },
     {
@@ -2426,7 +2421,6 @@
       "status": "ready_candidate",
       "issues": [],
       "warnings": [
-        "missing_item_ids",
         "conditional_start_time"
       ],
       "version": "7.3",
@@ -2469,9 +2463,6 @@
         "officialRaw": 400,
         "opGachaType": 400
       },
-      "missingItemNames": [
-        "达妮卡"
-      ],
       "candidateFile": "data/derived/genshin/v1-candidates/v1-candidate_zh-CN_80247769.json"
     },
     {
@@ -2481,7 +2472,6 @@
       "status": "ready_candidate",
       "issues": [],
       "warnings": [
-        "missing_item_ids",
         "conditional_start_time"
       ],
       "version": "7.3",
@@ -2524,9 +2514,6 @@
         "officialRaw": 301,
         "opGachaType": 301
       },
-      "missingItemNames": [
-        "安娜丝塔夏"
-      ],
       "candidateFile": "data/derived/genshin/v1-candidates/v1-candidate_zh-CN_80247770.json"
     }
   ]

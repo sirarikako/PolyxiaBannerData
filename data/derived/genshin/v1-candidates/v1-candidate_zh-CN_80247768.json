@@ -30,14 +30,14 @@
     "featured": {
       "fiveStar": [
         {
-          "itemId": null,
+          "itemId": "15517",
           "names": {
             "zh-CN": "银昼"
           },
           "type": "weapon"
         },
         {
-          "itemId": null,
+          "itemId": "12517",
           "names": {
             "zh-CN": "春潮"
           },
@@ -155,7 +155,6 @@
     "webstaticGachaId": "c441a2e7a02ae210915c3b140c3b9054b9d14f31"
   },
   "warnings": [
-    "missing_item_ids",
     "conditional_start_time"
   ],
   "manualAudit": {

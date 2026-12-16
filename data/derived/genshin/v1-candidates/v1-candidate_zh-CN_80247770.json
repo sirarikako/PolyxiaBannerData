@@ -30,7 +30,7 @@
     "featured": {
       "fiveStar": [
         {
-          "itemId": null,
+          "itemId": "10000149",
           "names": {
             "zh-CN": "安娜丝塔夏"
           },
@@ -133,7 +133,6 @@
     "webstaticGachaId": "177c7767baf54237b6d6ccb11866b39abbda8ca0"
   },
   "warnings": [
-    "missing_item_ids",
     "conditional_start_time"
   ],
   "manualAudit": {

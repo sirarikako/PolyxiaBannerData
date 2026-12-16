@@ -30,7 +30,7 @@
     "featured": {
       "fiveStar": [
         {
-          "itemId": null,
+          "itemId": "10000147",
           "names": {
             "zh-CN": "达妮卡"
           },
@@ -133,7 +133,6 @@
     "webstaticGachaId": "1859967c3d78c13b0098f796cbc075b851fe8755"
   },
   "warnings": [
-    "missing_item_ids",
     "conditional_start_time"
   ],
   "manualAudit": {
