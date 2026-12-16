@@ -2,12 +2,36 @@
   "data": {
     "list": [
       {
-        "begin_time": "2026-11-04 07:00:00",
-        "end_time": "2027-12-15 15:59:59",
-        "gacha_id": "0741a5b638d326614555c5538323b70e2a1c8d28",
+        "begin_time": "2026-12-16 07:00:00",
+        "end_time": "2028-01-26 15:59:59",
+        "gacha_id": "3bb70b953f76aec09f28ff5b5c403005fb0e15e5",
         "gacha_name": "常驻",
         "gacha_type": 200,
         "op_gacha_type": 200
+      },
+      {
+        "begin_time": "2026-12-16 07:00:00",
+        "end_time": "2027-01-05 17:59:00",
+        "gacha_id": "177c7767baf54237b6d6ccb11866b39abbda8ca0",
+        "gacha_name": "角色活动",
+        "gacha_type": 301,
+        "op_gacha_type": 301
+      },
+      {
+        "begin_time": "2026-12-16 07:00:00",
+        "end_time": "2027-01-05 17:59:00",
+        "gacha_id": "1859967c3d78c13b0098f796cbc075b851fe8755",
+        "gacha_name": "角色活动-2",
+        "gacha_type": 400,
+        "op_gacha_type": 400
+      },
+      {
+        "begin_time": "2026-12-16 07:00:00",
+        "end_time": "2027-01-05 17:59:00",
+        "gacha_id": "c441a2e7a02ae210915c3b140c3b9054b9d14f31",
+        "gacha_name": "武器活动",
+        "gacha_type": 302,
+        "op_gacha_type": 302
       }
     ]
   },

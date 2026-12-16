@@ -1,0 +1,16 @@
+{
+  "data": {
+    "list": [
+      {
+        "begin_time": "2026-11-04 07:00:00",
+        "end_time": "2027-12-15 15:59:59",
+        "gacha_id": "0741a5b638d326614555c5538323b70e2a1c8d28",
+        "gacha_name": "常驻",
+        "gacha_type": 200,
+        "op_gacha_type": 200
+      }
+    ]
+  },
+  "message": "ok",
+  "retcode": 0
+}

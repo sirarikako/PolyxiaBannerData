@@ -14,6 +14,34 @@
       "opGachaType": 200,
       "title": "「奔行<color=#757acdFF>世间</color>」常驻祈愿"
     },
+    "177c7767baf54237b6d6ccb11866b39abbda8ca0": {
+      "beginTime": "2026-12-16 07:00:00",
+      "detailChangedAt": "2026-12-16T10:09:21+08:00",
+      "detailFirstSeenAt": "2026-12-16T10:09:21+08:00",
+      "detailPath": "data/official/genshin/webstatic/details/177c7767baf54237b6d6ccb11866b39abbda8ca0.json",
+      "detailReadyAt": "2026-12-16T10:09:21+08:00",
+      "detailSha256": "3203eb4b156f840d93fc869ea6e30772c985f8e1a53945cab5a255bfce5fec39",
+      "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/177c7767baf54237b6d6ccb11866b39abbda8ca0/zh-cn.json",
+      "endTime": "2027-01-05 17:59:00",
+      "firstSeenAt": "2026-12-16T10:09:21+08:00",
+      "gachaType": 301,
+      "opGachaType": 301,
+      "title": "「<color=#35AACCFF>极夜</color>初晓时」活动祈愿"
+    },
+    "1859967c3d78c13b0098f796cbc075b851fe8755": {
+      "beginTime": "2026-12-16 07:00:00",
+      "detailChangedAt": "2026-12-16T10:09:21+08:00",
+      "detailFirstSeenAt": "2026-12-16T10:09:21+08:00",
+      "detailPath": "data/official/genshin/webstatic/details/1859967c3d78c13b0098f796cbc075b851fe8755.json",
+      "detailReadyAt": "2026-12-16T10:09:21+08:00",
+      "detailSha256": "2e7ff6534490c68a421e9709cd101ab3d072b609a49a2b711abb5a9f0aa216cf",
+      "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/1859967c3d78c13b0098f796cbc075b851fe8755/zh-cn.json",
+      "endTime": "2027-01-05 17:59:00",
+      "firstSeenAt": "2026-12-16T10:09:21+08:00",
+      "gachaType": 400,
+      "opGachaType": 400,
+      "title": "「<color=#6957C2FF>奉星</color>执仪」活动祈愿"
+    },
     "1cfa755cb07057ea689c6a96abb8ffad9c93c789": {
       "beginTime": "2026-11-04 07:00:00",
       "detailChangedAt": "2026-11-15T10:04:37+08:00",
@@ -27,6 +55,20 @@
       "gachaType": 301,
       "opGachaType": 301,
       "title": "「<color=#6957C2FF>万序</color>衍盈」活动祈愿"
+    },
+    "3bb70b953f76aec09f28ff5b5c403005fb0e15e5": {
+      "beginTime": "2026-12-16 07:00:00",
+      "detailChangedAt": "2026-12-16T10:09:21+08:00",
+      "detailFirstSeenAt": "2026-12-16T10:09:21+08:00",
+      "detailPath": "data/official/genshin/webstatic/details/3bb70b953f76aec09f28ff5b5c403005fb0e15e5.json",
+      "detailReadyAt": "2026-12-16T10:09:21+08:00",
+      "detailSha256": "a989da8276a60ab09d145f0246ca76f41b926ce127a3c5e70fe59bf985b434c9",
+      "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/3bb70b953f76aec09f28ff5b5c403005fb0e15e5/zh-cn.json",
+      "endTime": "2028-01-26 15:59:59",
+      "firstSeenAt": "2026-12-16T10:09:21+08:00",
+      "gachaType": 200,
+      "opGachaType": 200,
+      "title": "「奔行<color=#757acdFF>世间</color>」常驻祈愿"
     },
     "3c090a50c162c12ba757a85dcbf149f77fb8f975": {
       "beginTime": "2026-11-24 18:00:00",
@@ -111,13 +153,27 @@
       "gachaType": 500,
       "opGachaType": 500,
       "title": "「<color=#EC4923FF>炎天</color>铸名」集录祈愿"
+    },
+    "c441a2e7a02ae210915c3b140c3b9054b9d14f31": {
+      "beginTime": "2026-12-16 07:00:00",
+      "detailChangedAt": "2026-12-16T10:09:21+08:00",
+      "detailFirstSeenAt": "2026-12-16T10:09:21+08:00",
+      "detailPath": "data/official/genshin/webstatic/details/c441a2e7a02ae210915c3b140c3b9054b9d14f31.json",
+      "detailReadyAt": "2026-12-16T10:09:21+08:00",
+      "detailSha256": "00021ae92f860459738c48b0be4835373616ad622da9a438ba2679cfae066b7a",
+      "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/c441a2e7a02ae210915c3b140c3b9054b9d14f31/zh-cn.json",
+      "endTime": "2027-01-05 17:59:00",
+      "firstSeenAt": "2026-12-16T10:09:21+08:00",
+      "gachaType": 302,
+      "opGachaType": 302,
+      "title": "「<color=#EF7C1AFF>神铸</color>赋形」活动祈愿"
     }
   },
   "format": "genshin-webstatic-checkpoint-v1",
   "list": {
-    "changedAt": "2026-12-15T15:35:05+08:00",
+    "changedAt": "2026-12-16T10:09:21+08:00",
     "firstSeenAt": "2026-11-15T10:04:37+08:00",
-    "sha256": "b28180b097e2972a1129ce11df7945031b0f58f595b6141ad5b2eaa5a74ae2dc",
+    "sha256": "a14494fe88ab543426ac3639dbd96d7f6416624aa6e90c31ddf044b729cb08e6",
     "url": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/gacha/list.json"
   }
 }
