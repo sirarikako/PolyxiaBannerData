@@ -3649,6 +3649,225 @@
         "role": "used_in_candidate",
         "unique": true
       }
+    },
+    "gi-000309": {
+      "candidateFile": "data/derived/genshin/v1-candidates/v1-candidate_zh-CN_80247770.json",
+      "candidateReadyObservedAt": "2026-12-16T10:24:46+08:00",
+      "fieldSources": {
+        "featured.fiveStar": [
+          "miyoushe:80247770"
+        ],
+        "featured.fourStar": [
+          "miyoushe:80247770"
+        ],
+        "featured.itemId": [
+          "official-item-mapping"
+        ],
+        "gachaTypes.raw": [
+          "webstatic:177c7767baf54237b6d6ccb11866b39abbda8ca0"
+        ],
+        "gachaTypes.uigf": [
+          "uigf-mapping:character_event"
+        ],
+        "gameVersion": [
+          "miyoushe:80289972",
+          "miyoushe:80279145"
+        ],
+        "names.zh-CN": [
+          "miyoushe:80247770"
+        ],
+        "phase": [
+          "miyoushe:80279145"
+        ],
+        "poolType": [
+          "miyoushe:80247770"
+        ],
+        "regions.endAt": [
+          "miyoushe:80247770:image-ocr"
+        ],
+        "regions.startAt": [
+          "miyoushe:80289972",
+          "miyoushe:80279145",
+          "miyoushe:80247770"
+        ]
+      },
+      "firstObservedAt": "2026-12-16T10:24:46+08:00",
+      "linkedV1Id": "gi-000309",
+      "sourceFirstObservedAt": {
+        "version_update": "2026-12-16T10:24:46+08:00",
+        "wish_notice": "2026-12-14T17:59:56+08:00",
+        "wish_preview": "2026-12-16T00:02:46+08:00"
+      },
+      "sourceRefs": {
+        "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247770.json",
+        "noticePostId": "80247770",
+        "noticeSourceKey": "80247770",
+        "previewFile": "data/derived/genshin/wish-previews/wish-preview_zh-CN_7.3-phase-1.json",
+        "previewPostId": "80279145",
+        "versionUpdateFile": "data/derived/genshin/version-updates/version-update_zh-CN_7.3.json",
+        "versionUpdatePostId": "80289972",
+        "webstaticGachaId": "177c7767baf54237b6d6ccb11866b39abbda8ca0"
+      },
+      "status": "published",
+      "webstatic": {
+        "contributedFields": [
+          "gachaTypes.raw"
+        ],
+        "detailsReadyAt": "2026-12-16T10:09:21+08:00",
+        "firstSeenAt": "2026-12-16T10:09:21+08:00",
+        "gachaIds": [
+          "177c7767baf54237b6d6ccb11866b39abbda8ca0"
+        ],
+        "role": "used_in_candidate",
+        "unique": true
+      }
+    },
+    "gi-000310": {
+      "candidateFile": "data/derived/genshin/v1-candidates/v1-candidate_zh-CN_80247769.json",
+      "candidateReadyObservedAt": "2026-12-16T10:24:46+08:00",
+      "fieldSources": {
+        "featured.fiveStar": [
+          "miyoushe:80247769"
+        ],
+        "featured.fourStar": [
+          "miyoushe:80247769"
+        ],
+        "featured.itemId": [
+          "official-item-mapping"
+        ],
+        "gachaTypes.raw": [
+          "webstatic:1859967c3d78c13b0098f796cbc075b851fe8755"
+        ],
+        "gachaTypes.uigf": [
+          "uigf-mapping:character_event_2"
+        ],
+        "gameVersion": [
+          "miyoushe:80289972",
+          "miyoushe:80279145"
+        ],
+        "names.zh-CN": [
+          "miyoushe:80247769"
+        ],
+        "phase": [
+          "miyoushe:80279145"
+        ],
+        "poolType": [
+          "miyoushe:80247769"
+        ],
+        "regions.endAt": [
+          "miyoushe:80247769:image-ocr"
+        ],
+        "regions.startAt": [
+          "miyoushe:80289972",
+          "miyoushe:80279145",
+          "miyoushe:80247769"
+        ]
+      },
+      "firstObservedAt": "2026-12-16T10:24:46+08:00",
+      "linkedV1Id": "gi-000310",
+      "sourceFirstObservedAt": {
+        "version_update": "2026-12-16T10:24:46+08:00",
+        "wish_notice": "2026-12-14T17:59:56+08:00",
+        "wish_preview": "2026-12-16T00:02:46+08:00"
+      },
+      "sourceRefs": {
+        "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247769.json",
+        "noticePostId": "80247769",
+        "noticeSourceKey": "80247769",
+        "previewFile": "data/derived/genshin/wish-previews/wish-preview_zh-CN_7.3-phase-1.json",
+        "previewPostId": "80279145",
+        "versionUpdateFile": "data/derived/genshin/version-updates/version-update_zh-CN_7.3.json",
+        "versionUpdatePostId": "80289972",
+        "webstaticGachaId": "1859967c3d78c13b0098f796cbc075b851fe8755"
+      },
+      "status": "published",
+      "webstatic": {
+        "contributedFields": [
+          "gachaTypes.raw"
+        ],
+        "detailsReadyAt": "2026-12-16T10:09:21+08:00",
+        "firstSeenAt": "2026-12-16T10:09:21+08:00",
+        "gachaIds": [
+          "1859967c3d78c13b0098f796cbc075b851fe8755"
+        ],
+        "role": "used_in_candidate",
+        "unique": true
+      }
+    },
+    "gi-000311": {
+      "candidateFile": "data/derived/genshin/v1-candidates/v1-candidate_zh-CN_80247768.json",
+      "candidateReadyObservedAt": "2026-12-16T10:24:46+08:00",
+      "fieldSources": {
+        "fatePointLimit": [
+          "verified-current-project-rule"
+        ],
+        "featured.fiveStar": [
+          "miyoushe:80247768"
+        ],
+        "featured.fourStar": [
+          "miyoushe:80247768"
+        ],
+        "featured.itemId": [
+          "official-item-mapping"
+        ],
+        "gachaTypes.raw": [
+          "webstatic:c441a2e7a02ae210915c3b140c3b9054b9d14f31"
+        ],
+        "gachaTypes.uigf": [
+          "uigf-mapping:weapon_event"
+        ],
+        "gameVersion": [
+          "miyoushe:80289972",
+          "miyoushe:80279145"
+        ],
+        "names.zh-CN": [
+          "miyoushe:80247768"
+        ],
+        "phase": [
+          "miyoushe:80279145"
+        ],
+        "poolType": [
+          "miyoushe:80247768"
+        ],
+        "regions.endAt": [
+          "miyoushe:80247768:image-ocr"
+        ],
+        "regions.startAt": [
+          "miyoushe:80289972",
+          "miyoushe:80279145",
+          "miyoushe:80247768"
+        ]
+      },
+      "firstObservedAt": "2026-12-16T10:24:46+08:00",
+      "linkedV1Id": "gi-000311",
+      "sourceFirstObservedAt": {
+        "version_update": "2026-12-16T10:24:46+08:00",
+        "wish_notice": "2026-12-14T17:59:56+08:00",
+        "wish_preview": "2026-12-16T00:02:46+08:00"
+      },
+      "sourceRefs": {
+        "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247768.json",
+        "noticePostId": "80247768",
+        "noticeSourceKey": "80247768",
+        "previewFile": "data/derived/genshin/wish-previews/wish-preview_zh-CN_7.3-phase-1.json",
+        "previewPostId": "80279145",
+        "versionUpdateFile": "data/derived/genshin/version-updates/version-update_zh-CN_7.3.json",
+        "versionUpdatePostId": "80289972",
+        "webstaticGachaId": "c441a2e7a02ae210915c3b140c3b9054b9d14f31"
+      },
+      "status": "published",
+      "webstatic": {
+        "contributedFields": [
+          "gachaTypes.raw"
+        ],
+        "detailsReadyAt": "2026-12-16T10:09:21+08:00",
+        "firstSeenAt": "2026-12-16T10:09:21+08:00",
+        "gachaIds": [
+          "c441a2e7a02ae210915c3b140c3b9054b9d14f31"
+        ],
+        "role": "used_in_candidate",
+        "unique": true
+      }
     }
   },
   "format": "genshin-source-observations-v1",
@@ -4880,6 +5099,18 @@
       "firstObservedAt": "2026-12-16T00:02:46+08:00",
       "kind": "wish_preview",
       "sourcePublishedAt": "2026-12-15T18:00:12+08:00"
+    },
+    "miyoushe:80289972": {
+      "availableFields": [
+        "maintenance",
+        "newCharacters",
+        "newWeapons",
+        "version"
+      ],
+      "file": "data/derived/genshin/version-updates/version-update_zh-CN_7.3.json",
+      "firstObservedAt": "2026-12-16T10:24:46+08:00",
+      "kind": "version_update",
+      "sourcePublishedAt": "2026-12-16T07:00:12+08:00"
     }
   }
 }
