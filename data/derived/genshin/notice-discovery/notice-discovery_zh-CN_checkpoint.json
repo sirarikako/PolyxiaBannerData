@@ -5,6 +5,8 @@
   "feeds": {
     "1": {
       "anchors": [
+        "80292337",
+        "80289972",
         "80277299",
         "80276852",
         "80276401",
@@ -22,11 +24,9 @@
         "79836279",
         "79766514",
         "79660855",
-        "79660853",
-        "79660850",
-        "79660849"
+        "79660853"
       ],
-      "lastCheckedAt": "2026-12-15T18:53:07+08:00",
+      "lastCheckedAt": "2026-12-16T10:23:23+08:00",
       "initializedOnly": false
     },
     "3": {
@@ -52,7 +52,7 @@
         "80025849",
         "79997576"
       ],
-      "lastCheckedAt": "2026-12-15T18:53:08+08:00",
+      "lastCheckedAt": "2026-12-16T10:23:25+08:00",
       "initializedOnly": false
     }
   },
@@ -679,9 +679,15 @@
       "title": "7.3版本活动祈愿预告第一期",
       "outputFile": "data/derived/genshin/wish-previews/wish-preview_zh-CN_7.3-phase-1.json",
       "completedAt": "2026-12-15T18:57:14+08:00"
+    },
+    "80289972": {
+      "kind": "version_update",
+      "title": "「她所眷爱的世界」7.3版本更新说明",
+      "outputFile": "data/derived/genshin/version-updates/version-update_zh-CN_7.3.json",
+      "completedAt": "2026-12-16T10:23:44+08:00"
     }
   },
-  "updatedAt": "2026-12-15T18:57:14+08:00",
+  "updatedAt": "2026-12-16T10:23:44+08:00",
   "unrecognized": {},
   "pairingSince": "2026-10-31"
 }

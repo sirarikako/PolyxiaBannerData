@@ -1,0 +1,146 @@
+{
+  "format": "genshin-v1-candidate-zh-CN-v1",
+  "game": "genshin",
+  "locale": "zh-CN",
+  "status": "ready_candidate",
+  "postId": "80247769",
+  "sourceKey": "80247769",
+  "version": "7.3",
+  "phase": 1,
+  "bannerName": "奉星执仪",
+  "poolType": "character_event_2",
+  "variant": null,
+  "existingV1Id": null,
+  "v1Draft": {
+    "gameVersion": "7.3",
+    "phase": 1,
+    "category": "character",
+    "poolType": "character_event_2",
+    "names": {
+      "zh-CN": "奉星执仪"
+    },
+    "gachaTypes": {
+      "raw": [
+        "400"
+      ],
+      "uigf": [
+        "301"
+      ]
+    },
+    "featured": {
+      "fiveStar": [
+        {
+          "itemId": null,
+          "names": {
+            "zh-CN": "达妮卡"
+          },
+          "type": "character"
+        }
+      ],
+      "fourStar": [
+        {
+          "itemId": "10000148",
+          "names": {
+            "zh-CN": "阿罗夏"
+          },
+          "type": "character"
+        },
+        {
+          "itemId": "10000074",
+          "names": {
+            "zh-CN": "莱依拉"
+          },
+          "type": "character"
+        },
+        {
+          "itemId": "10000043",
+          "names": {
+            "zh-CN": "砂糖"
+          },
+          "type": "character"
+        }
+      ]
+    },
+    "regions": [
+      {
+        "server": "cn_official",
+        "startAt": null,
+        "endAt": "2027-01-05T18:00:00+08:00"
+      }
+    ],
+    "sources": [
+      {
+        "provider": "miyoushe",
+        "url": "https://www.miyoushe.com/ys/article/80279145"
+      },
+      {
+        "provider": "miyoushe",
+        "url": "https://www.miyoushe.com/ys/article/80247769"
+      },
+      {
+        "provider": "webstatic",
+        "externalId": "1859967c3d78c13b0098f796cbc075b851fe8755",
+        "url": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/1859967c3d78c13b0098f796cbc075b851fe8755/zh-cn.json"
+      }
+    ]
+  },
+  "timeEvidence": {
+    "versionMaintenanceStartAt": "2026-12-16T06:00:00+08:00",
+    "previewEndAt": "2027-01-05T17:59:00+08:00",
+    "ocrEndAt": "2027-01-05T17:59:00+08:00",
+    "ocrStatus": "recognized_conditional",
+    "endTimeSource": "ocr",
+    "manualFile": null,
+    "ocrImageSha256": "d31fc0eaf40f082b4b99e4cf1777ee8bd70de063fb1cdf281a5acb8eebc5feca",
+    "startRaw": "7.3版本更新后",
+    "endRaw": "2027/01/05 17:59",
+    "startCondition": "after_version_update",
+    "exclusiveEndPolicy": "原公告分钟结束时间 + 1 分钟；仅候选转换"
+  },
+  "gachaTypeEvidence": {
+    "status": "verified",
+    "raw": [
+      "400"
+    ],
+    "uigf": [
+      "301"
+    ],
+    "gachaId": "1859967c3d78c13b0098f796cbc075b851fe8755",
+    "detailSha256": "2e7ff6534490c68a421e9709cd101ab3d072b609a49a2b711abb5a9f0aa216cf",
+    "url": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/1859967c3d78c13b0098f796cbc075b851fe8755/zh-cn.json",
+    "officialRaw": 400,
+    "opGachaType": 400
+  },
+  "webstaticAugmentation": {
+    "gachaId": "1859967c3d78c13b0098f796cbc075b851fe8755",
+    "detailSha256": "2e7ff6534490c68a421e9709cd101ab3d072b609a49a2b711abb5a9f0aa216cf",
+    "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/1859967c3d78c13b0098f796cbc075b851fe8755/zh-cn.json",
+    "usedFields": [
+      "gachaTypes.raw"
+    ],
+    "fieldModes": {
+      "gachaTypes.raw": "webstatic_only"
+    }
+  },
+  "provenance": {
+    "versionUpdateFile": "data/derived/genshin/version-updates/version-update_zh-CN_7.3.json",
+    "versionUpdatePostId": "80289972",
+    "previewFile": "data/derived/genshin/wish-previews/wish-preview_zh-CN_7.3-phase-1.json",
+    "previewPostId": "80279145",
+    "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247769.json",
+    "noticePostId": "80247769",
+    "noticeSourceKey": "80247769",
+    "webstaticGachaId": "1859967c3d78c13b0098f796cbc075b851fe8755"
+  },
+  "warnings": [
+    "missing_item_ids",
+    "conditional_start_time"
+  ],
+  "manualAudit": {
+    "filled": [],
+    "matched": [],
+    "file": null,
+    "sources": []
+  },
+  "note": "离线候选；不自动确定版本更新后的精确开池时间，不自动分配内部 ID，不修改正式 v1"
+}

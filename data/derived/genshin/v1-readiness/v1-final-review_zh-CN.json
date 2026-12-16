@@ -5,18 +5,37 @@
   "publicationEnabled": false,
   "blockingNotifications": [],
   "counts": {
-    "ready": 60,
-    "waiting": 10,
+    "ready": 63,
+    "waiting": 7,
     "conflict": 0,
     "requiresAttention": 0,
     "blocking": 0,
     "warnings": 0,
-    "wouldAppend": 0,
+    "wouldAppend": 3,
     "wouldUpdateExisting": 0
   },
   "preview": {
     "mode": "dry-run",
-    "appended": [],
+    "appended": [
+      {
+        "id": "gi-000309",
+        "postId": "80247770",
+        "name": "极夜初晓时",
+        "manual": false
+      },
+      {
+        "id": "gi-000310",
+        "postId": "80247769",
+        "name": "奉星执仪",
+        "manual": false
+      },
+      {
+        "id": "gi-000311",
+        "postId": "80247768",
+        "name": "神铸赋形",
+        "manual": false
+      }
+    ],
     "updatedExistingIds": []
   },
   "notifications": {}

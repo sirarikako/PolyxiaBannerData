@@ -1,0 +1,60 @@
+{
+  "format": "genshin-version-update-v1",
+  "game": "genshin",
+  "locale": "zh-CN",
+  "version": "7.3",
+  "versionName": "她所眷爱的世界",
+  "maintenance": {
+    "startAt": "2026-12-16T06:00:00+08:00",
+    "estimatedDurationHours": 5,
+    "estimatedEndAt": "2026-12-16T11:00:00+08:00"
+  },
+  "newCharacters": [
+    {
+      "name": "安娜丝塔夏",
+      "rarity": 5,
+      "title": "霜冕昭苏",
+      "element": "冰",
+      "weaponType": "弓"
+    },
+    {
+      "name": "达妮卡",
+      "rarity": 5,
+      "title": "冬宫侍影",
+      "element": "雷",
+      "weaponType": "双手剑"
+    }
+  ],
+  "newWeapons": [
+    {
+      "name": "银昼",
+      "rarity": 5,
+      "weaponType": "弓",
+      "acquisition": "wish"
+    },
+    {
+      "name": "春潮",
+      "rarity": 5,
+      "weaponType": "双手剑",
+      "acquisition": "wish"
+    },
+    {
+      "name": "炎烈狮牙",
+      "rarity": 4,
+      "weaponType": "双手剑",
+      "acquisition": "event"
+    }
+  ],
+  "source": {
+    "postId": "80289972",
+    "title": "「她所眷爱的世界」7.3版本更新说明",
+    "url": "https://www.miyoushe.com/ys/article/80289972",
+    "publishedAt": "2026-12-16T07:00:12+08:00",
+    "updatedAt": "2026-12-16T10:18:35+08:00",
+    "rawFile": "data/announcements/genshin/zh-cn/miyoushe/posts/80289972.json"
+  },
+  "review": {
+    "status": "pending_manual_review",
+    "warnings": []
+  }
+}

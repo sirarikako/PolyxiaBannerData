@@ -4,13 +4,13 @@
   "locale": "zh-CN",
   "policy": "按公告逐池匹配；关键人工差异阻断；普通差异在最终报告通知，不阻断发布",
   "counts": {
-    "versionUpdateFiles": 11,
+    "versionUpdateFiles": 12,
     "previewFiles": 21,
     "noticeFiles": 70,
     "evaluatedNotices": 70,
     "statuses": {
-      "ready_candidate": 60,
-      "waiting": 10
+      "ready_candidate": 63,
+      "waiting": 7
     }
   },
   "sourceErrors": [],
@@ -2367,15 +2367,16 @@
       "postId": "80247768",
       "sourceKey": "80247768",
       "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247768.json",
-      "status": "waiting",
-      "issues": [
-        "waiting_version_update"
+      "status": "ready_candidate",
+      "issues": [],
+      "warnings": [
+        "missing_item_ids",
+        "conditional_start_time"
       ],
-      "warnings": [],
       "version": "7.3",
       "phase": 1,
       "previewFile": "data/derived/genshin/wish-previews/wish-preview_zh-CN_7.3-phase-1.json",
-      "versionUpdateFile": null,
+      "versionUpdateFile": "data/derived/genshin/version-updates/version-update_zh-CN_7.3.json",
       "existingV1Id": null,
       "manualDifferences": [],
       "blockingDifferences": [],
@@ -2388,21 +2389,50 @@
       "manualEvidence": null,
       "recoveredFromRaw": false,
       "endTimeEvidence": "ocr",
-      "manualAudits": []
+      "manualAudits": [],
+      "webstatic": {
+        "status": "matched",
+        "usedFields": [],
+        "fieldModes": {},
+        "conflicts": [],
+        "gachaId": "c441a2e7a02ae210915c3b140c3b9054b9d14f31",
+        "detailSha256": "00021ae92f860459738c48b0be4835373616ad622da9a438ba2679cfae066b7a",
+        "url": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/c441a2e7a02ae210915c3b140c3b9054b9d14f31/zh-cn.json"
+      },
+      "officialGachaType": {
+        "status": "verified",
+        "raw": [
+          "302"
+        ],
+        "uigf": [
+          "302"
+        ],
+        "gachaId": "c441a2e7a02ae210915c3b140c3b9054b9d14f31",
+        "detailSha256": "00021ae92f860459738c48b0be4835373616ad622da9a438ba2679cfae066b7a",
+        "url": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/c441a2e7a02ae210915c3b140c3b9054b9d14f31/zh-cn.json",
+        "officialRaw": 302,
+        "opGachaType": 302
+      },
+      "missingItemNames": [
+        "春潮",
+        "银昼"
+      ],
+      "candidateFile": "data/derived/genshin/v1-candidates/v1-candidate_zh-CN_80247768.json"
     },
     {
       "postId": "80247769",
       "sourceKey": "80247769",
       "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247769.json",
-      "status": "waiting",
-      "issues": [
-        "waiting_version_update"
+      "status": "ready_candidate",
+      "issues": [],
+      "warnings": [
+        "missing_item_ids",
+        "conditional_start_time"
       ],
-      "warnings": [],
       "version": "7.3",
       "phase": 1,
       "previewFile": "data/derived/genshin/wish-previews/wish-preview_zh-CN_7.3-phase-1.json",
-      "versionUpdateFile": null,
+      "versionUpdateFile": "data/derived/genshin/version-updates/version-update_zh-CN_7.3.json",
       "existingV1Id": null,
       "manualDifferences": [],
       "blockingDifferences": [],
@@ -2415,21 +2445,49 @@
       "manualEvidence": null,
       "recoveredFromRaw": false,
       "endTimeEvidence": "ocr",
-      "manualAudits": []
+      "manualAudits": [],
+      "webstatic": {
+        "status": "matched",
+        "usedFields": [],
+        "fieldModes": {},
+        "conflicts": [],
+        "gachaId": "1859967c3d78c13b0098f796cbc075b851fe8755",
+        "detailSha256": "2e7ff6534490c68a421e9709cd101ab3d072b609a49a2b711abb5a9f0aa216cf",
+        "url": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/1859967c3d78c13b0098f796cbc075b851fe8755/zh-cn.json"
+      },
+      "officialGachaType": {
+        "status": "verified",
+        "raw": [
+          "400"
+        ],
+        "uigf": [
+          "301"
+        ],
+        "gachaId": "1859967c3d78c13b0098f796cbc075b851fe8755",
+        "detailSha256": "2e7ff6534490c68a421e9709cd101ab3d072b609a49a2b711abb5a9f0aa216cf",
+        "url": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/1859967c3d78c13b0098f796cbc075b851fe8755/zh-cn.json",
+        "officialRaw": 400,
+        "opGachaType": 400
+      },
+      "missingItemNames": [
+        "达妮卡"
+      ],
+      "candidateFile": "data/derived/genshin/v1-candidates/v1-candidate_zh-CN_80247769.json"
     },
     {
       "postId": "80247770",
       "sourceKey": "80247770",
       "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247770.json",
-      "status": "waiting",
-      "issues": [
-        "waiting_version_update"
+      "status": "ready_candidate",
+      "issues": [],
+      "warnings": [
+        "missing_item_ids",
+        "conditional_start_time"
       ],
-      "warnings": [],
       "version": "7.3",
       "phase": 1,
       "previewFile": "data/derived/genshin/wish-previews/wish-preview_zh-CN_7.3-phase-1.json",
-      "versionUpdateFile": null,
+      "versionUpdateFile": "data/derived/genshin/version-updates/version-update_zh-CN_7.3.json",
       "existingV1Id": null,
       "manualDifferences": [],
       "blockingDifferences": [],
@@ -2442,7 +2500,34 @@
       "manualEvidence": null,
       "recoveredFromRaw": false,
       "endTimeEvidence": "ocr",
-      "manualAudits": []
+      "manualAudits": [],
+      "webstatic": {
+        "status": "matched",
+        "usedFields": [],
+        "fieldModes": {},
+        "conflicts": [],
+        "gachaId": "177c7767baf54237b6d6ccb11866b39abbda8ca0",
+        "detailSha256": "3203eb4b156f840d93fc869ea6e30772c985f8e1a53945cab5a255bfce5fec39",
+        "url": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/177c7767baf54237b6d6ccb11866b39abbda8ca0/zh-cn.json"
+      },
+      "officialGachaType": {
+        "status": "verified",
+        "raw": [
+          "301"
+        ],
+        "uigf": [
+          "301"
+        ],
+        "gachaId": "177c7767baf54237b6d6ccb11866b39abbda8ca0",
+        "detailSha256": "3203eb4b156f840d93fc869ea6e30772c985f8e1a53945cab5a255bfce5fec39",
+        "url": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/177c7767baf54237b6d6ccb11866b39abbda8ca0/zh-cn.json",
+        "officialRaw": 301,
+        "opGachaType": 301
+      },
+      "missingItemNames": [
+        "安娜丝塔夏"
+      ],
+      "candidateFile": "data/derived/genshin/v1-candidates/v1-candidate_zh-CN_80247770.json"
     }
   ]
 }

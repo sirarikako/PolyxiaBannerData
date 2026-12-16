@@ -1,0 +1,168 @@
+{
+  "format": "genshin-v1-candidate-zh-CN-v1",
+  "game": "genshin",
+  "locale": "zh-CN",
+  "status": "ready_candidate",
+  "postId": "80247768",
+  "sourceKey": "80247768",
+  "version": "7.3",
+  "phase": 1,
+  "bannerName": "神铸赋形",
+  "poolType": "weapon_event",
+  "variant": null,
+  "existingV1Id": null,
+  "v1Draft": {
+    "gameVersion": "7.3",
+    "phase": 1,
+    "category": "weapon",
+    "poolType": "weapon_event",
+    "names": {
+      "zh-CN": "神铸赋形"
+    },
+    "gachaTypes": {
+      "raw": [
+        "302"
+      ],
+      "uigf": [
+        "302"
+      ]
+    },
+    "featured": {
+      "fiveStar": [
+        {
+          "itemId": null,
+          "names": {
+            "zh-CN": "银昼"
+          },
+          "type": "weapon"
+        },
+        {
+          "itemId": null,
+          "names": {
+            "zh-CN": "春潮"
+          },
+          "type": "weapon"
+        }
+      ],
+      "fourStar": [
+        {
+          "itemId": "15437",
+          "names": {
+            "zh-CN": "柔风游弦"
+          },
+          "type": "weapon"
+        },
+        {
+          "itemId": "11405",
+          "names": {
+            "zh-CN": "匣里龙吟"
+          },
+          "type": "weapon"
+        },
+        {
+          "itemId": "12405",
+          "names": {
+            "zh-CN": "雨裁"
+          },
+          "type": "weapon"
+        },
+        {
+          "itemId": "13407",
+          "names": {
+            "zh-CN": "西风长枪"
+          },
+          "type": "weapon"
+        },
+        {
+          "itemId": "14403",
+          "names": {
+            "zh-CN": "祭礼残章"
+          },
+          "type": "weapon"
+        }
+      ]
+    },
+    "regions": [
+      {
+        "server": "cn_official",
+        "startAt": null,
+        "endAt": "2027-01-05T18:00:00+08:00"
+      }
+    ],
+    "sources": [
+      {
+        "provider": "miyoushe",
+        "url": "https://www.miyoushe.com/ys/article/80279145"
+      },
+      {
+        "provider": "miyoushe",
+        "url": "https://www.miyoushe.com/ys/article/80247768"
+      },
+      {
+        "provider": "webstatic",
+        "externalId": "c441a2e7a02ae210915c3b140c3b9054b9d14f31",
+        "url": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/c441a2e7a02ae210915c3b140c3b9054b9d14f31/zh-cn.json"
+      }
+    ],
+    "fatePointLimit": 1
+  },
+  "timeEvidence": {
+    "versionMaintenanceStartAt": "2026-12-16T06:00:00+08:00",
+    "previewEndAt": "2027-01-05T17:59:00+08:00",
+    "ocrEndAt": "2027-01-05T17:59:00+08:00",
+    "ocrStatus": "recognized_conditional",
+    "endTimeSource": "ocr",
+    "manualFile": null,
+    "ocrImageSha256": "9dfadfc53970fccb7f64c87ce3a228a10601effe98ee3363c6d1eca967210919",
+    "startRaw": "7.3版本更新后",
+    "endRaw": "2027/01/05 17:59",
+    "startCondition": "after_version_update",
+    "exclusiveEndPolicy": "原公告分钟结束时间 + 1 分钟；仅候选转换"
+  },
+  "gachaTypeEvidence": {
+    "status": "verified",
+    "raw": [
+      "302"
+    ],
+    "uigf": [
+      "302"
+    ],
+    "gachaId": "c441a2e7a02ae210915c3b140c3b9054b9d14f31",
+    "detailSha256": "00021ae92f860459738c48b0be4835373616ad622da9a438ba2679cfae066b7a",
+    "url": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/c441a2e7a02ae210915c3b140c3b9054b9d14f31/zh-cn.json",
+    "officialRaw": 302,
+    "opGachaType": 302
+  },
+  "webstaticAugmentation": {
+    "gachaId": "c441a2e7a02ae210915c3b140c3b9054b9d14f31",
+    "detailSha256": "00021ae92f860459738c48b0be4835373616ad622da9a438ba2679cfae066b7a",
+    "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/c441a2e7a02ae210915c3b140c3b9054b9d14f31/zh-cn.json",
+    "usedFields": [
+      "gachaTypes.raw"
+    ],
+    "fieldModes": {
+      "gachaTypes.raw": "webstatic_only"
+    }
+  },
+  "provenance": {
+    "versionUpdateFile": "data/derived/genshin/version-updates/version-update_zh-CN_7.3.json",
+    "versionUpdatePostId": "80289972",
+    "previewFile": "data/derived/genshin/wish-previews/wish-preview_zh-CN_7.3-phase-1.json",
+    "previewPostId": "80279145",
+    "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247768.json",
+    "noticePostId": "80247768",
+    "noticeSourceKey": "80247768",
+    "webstaticGachaId": "c441a2e7a02ae210915c3b140c3b9054b9d14f31"
+  },
+  "warnings": [
+    "missing_item_ids",
+    "conditional_start_time"
+  ],
+  "manualAudit": {
+    "filled": [],
+    "matched": [],
+    "file": null,
+    "sources": []
+  },
+  "note": "离线候选；不自动确定版本更新后的精确开池时间，不自动分配内部 ID，不修改正式 v1"
+}
