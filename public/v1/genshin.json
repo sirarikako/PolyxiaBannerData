@@ -24774,7 +24774,7 @@
       "featured": {
         "fiveStar": [
           {
-            "itemId": null,
+            "itemId": "10000149",
             "names": {
               "zh-CN": "安娜丝塔夏"
             },
@@ -24848,7 +24848,7 @@
       "featured": {
         "fiveStar": [
           {
-            "itemId": null,
+            "itemId": "10000147",
             "names": {
               "zh-CN": "达妮卡"
             },
@@ -24922,14 +24922,14 @@
       "featured": {
         "fiveStar": [
           {
-            "itemId": null,
+            "itemId": "15517",
             "names": {
               "zh-CN": "银昼"
             },
             "type": "weapon"
           },
           {
-            "itemId": null,
+            "itemId": "12517",
             "names": {
               "zh-CN": "春潮"
             },
@@ -25001,6 +25001,6 @@
     }
   ],
   "game": "genshin",
-  "generatedAt": "2026-12-16T10:24:22+08:00",
+  "generatedAt": "2026-12-16T20:02:13+08:00",
   "schemaVersion": 1
 }
