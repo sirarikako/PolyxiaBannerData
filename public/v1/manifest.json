@@ -3,7 +3,7 @@
     "genshin": {
       "bannerCount": 313,
       "path": "genshin.json",
-      "sha256": "70bce9ec2df3f72a4f19a680b9b959287c83970e037da524a92be6e9c0063a08"
+      "sha256": "c02dab818c562242ab98a02e5526a7a83b13649cad61a44cdd29c8a99a1393d4"
     },
     "starrail": {
       "bannerCount": 302,
@@ -11,6 +11,6 @@
       "sha256": "b1168bc6a8199d706f44c93ab9722b052bb6a36badb19ff1a266eeb8b8924b09"
     }
   },
-  "generatedAt": "2026-12-16T10:24:38+08:00",
+  "generatedAt": "2026-12-16T20:02:35+08:00",
   "schemaVersion": 1
 }
