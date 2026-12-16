@@ -24754,9 +24754,253 @@
       "variant": "chronicled",
       "fatePointLimit": 1,
       "id": "gi-000308"
+    },
+    {
+      "gameVersion": "7.3",
+      "phase": 1,
+      "category": "character",
+      "poolType": "character_event",
+      "names": {
+        "zh-CN": "极夜初晓时"
+      },
+      "gachaTypes": {
+        "raw": [
+          "301"
+        ],
+        "uigf": [
+          "301"
+        ]
+      },
+      "featured": {
+        "fiveStar": [
+          {
+            "itemId": null,
+            "names": {
+              "zh-CN": "安娜丝塔夏"
+            },
+            "type": "character"
+          }
+        ],
+        "fourStar": [
+          {
+            "itemId": "10000148",
+            "names": {
+              "zh-CN": "阿罗夏"
+            },
+            "type": "character"
+          },
+          {
+            "itemId": "10000074",
+            "names": {
+              "zh-CN": "莱依拉"
+            },
+            "type": "character"
+          },
+          {
+            "itemId": "10000043",
+            "names": {
+              "zh-CN": "砂糖"
+            },
+            "type": "character"
+          }
+        ]
+      },
+      "regions": [
+        {
+          "server": "cn_official",
+          "startAt": "2026-12-16T06:00:00+08:00",
+          "endAt": "2027-01-05T18:00:00+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/ys/article/80279145"
+        },
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/ys/article/80247770"
+        },
+        {
+          "provider": "webstatic",
+          "externalId": "177c7767baf54237b6d6ccb11866b39abbda8ca0",
+          "url": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/177c7767baf54237b6d6ccb11866b39abbda8ca0/zh-cn.json"
+        }
+      ],
+      "id": "gi-000309"
+    },
+    {
+      "gameVersion": "7.3",
+      "phase": 1,
+      "category": "character",
+      "poolType": "character_event_2",
+      "names": {
+        "zh-CN": "奉星执仪"
+      },
+      "gachaTypes": {
+        "raw": [
+          "400"
+        ],
+        "uigf": [
+          "301"
+        ]
+      },
+      "featured": {
+        "fiveStar": [
+          {
+            "itemId": null,
+            "names": {
+              "zh-CN": "达妮卡"
+            },
+            "type": "character"
+          }
+        ],
+        "fourStar": [
+          {
+            "itemId": "10000148",
+            "names": {
+              "zh-CN": "阿罗夏"
+            },
+            "type": "character"
+          },
+          {
+            "itemId": "10000074",
+            "names": {
+              "zh-CN": "莱依拉"
+            },
+            "type": "character"
+          },
+          {
+            "itemId": "10000043",
+            "names": {
+              "zh-CN": "砂糖"
+            },
+            "type": "character"
+          }
+        ]
+      },
+      "regions": [
+        {
+          "server": "cn_official",
+          "startAt": "2026-12-16T06:00:00+08:00",
+          "endAt": "2027-01-05T18:00:00+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/ys/article/80279145"
+        },
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/ys/article/80247769"
+        },
+        {
+          "provider": "webstatic",
+          "externalId": "1859967c3d78c13b0098f796cbc075b851fe8755",
+          "url": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/1859967c3d78c13b0098f796cbc075b851fe8755/zh-cn.json"
+        }
+      ],
+      "id": "gi-000310"
+    },
+    {
+      "gameVersion": "7.3",
+      "phase": 1,
+      "category": "weapon",
+      "poolType": "weapon_event",
+      "names": {
+        "zh-CN": "神铸赋形"
+      },
+      "gachaTypes": {
+        "raw": [
+          "302"
+        ],
+        "uigf": [
+          "302"
+        ]
+      },
+      "featured": {
+        "fiveStar": [
+          {
+            "itemId": null,
+            "names": {
+              "zh-CN": "银昼"
+            },
+            "type": "weapon"
+          },
+          {
+            "itemId": null,
+            "names": {
+              "zh-CN": "春潮"
+            },
+            "type": "weapon"
+          }
+        ],
+        "fourStar": [
+          {
+            "itemId": "15437",
+            "names": {
+              "zh-CN": "柔风游弦"
+            },
+            "type": "weapon"
+          },
+          {
+            "itemId": "11405",
+            "names": {
+              "zh-CN": "匣里龙吟"
+            },
+            "type": "weapon"
+          },
+          {
+            "itemId": "12405",
+            "names": {
+              "zh-CN": "雨裁"
+            },
+            "type": "weapon"
+          },
+          {
+            "itemId": "13407",
+            "names": {
+              "zh-CN": "西风长枪"
+            },
+            "type": "weapon"
+          },
+          {
+            "itemId": "14403",
+            "names": {
+              "zh-CN": "祭礼残章"
+            },
+            "type": "weapon"
+          }
+        ]
+      },
+      "regions": [
+        {
+          "server": "cn_official",
+          "startAt": "2026-12-16T06:00:00+08:00",
+          "endAt": "2027-01-05T18:00:00+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/ys/article/80279145"
+        },
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/ys/article/80247768"
+        },
+        {
+          "provider": "webstatic",
+          "externalId": "c441a2e7a02ae210915c3b140c3b9054b9d14f31",
+          "url": "https://operation-webstatic.mihoyo.com/gacha_info/hk4e/cn_gf01/c441a2e7a02ae210915c3b140c3b9054b9d14f31/zh-cn.json"
+        }
+      ],
+      "fatePointLimit": 1,
+      "id": "gi-000311"
     }
   ],
   "game": "genshin",
-  "generatedAt": "2026-11-24T02:16:49+08:00",
+  "generatedAt": "2026-12-16T10:24:22+08:00",
   "schemaVersion": 1
 }

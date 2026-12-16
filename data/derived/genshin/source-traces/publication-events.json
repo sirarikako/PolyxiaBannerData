@@ -232,6 +232,183 @@
         "webstaticGachaId": "bb58564131a42b9736d3e2910325003f972784d8"
       },
       "v1Id": "gi-000308"
+    },
+    {
+      "action": "created",
+      "attributionStatus": "matched_candidate",
+      "candidateFile": "data/derived/genshin/v1-candidates/v1-candidate_zh-CN_80247770.json",
+      "candidateSourceKey": "80247770",
+      "fieldSources": {
+        "featured.fiveStar": [
+          "miyoushe:80247770"
+        ],
+        "featured.fourStar": [
+          "miyoushe:80247770"
+        ],
+        "featured.itemId": [
+          "official-item-mapping"
+        ],
+        "gachaTypes.raw": [
+          "webstatic:177c7767baf54237b6d6ccb11866b39abbda8ca0"
+        ],
+        "gachaTypes.uigf": [
+          "uigf-mapping:character_event"
+        ],
+        "gameVersion": [
+          "miyoushe:80289972",
+          "miyoushe:80279145"
+        ],
+        "names.zh-CN": [
+          "miyoushe:80247770"
+        ],
+        "phase": [
+          "miyoushe:80279145"
+        ],
+        "poolType": [
+          "miyoushe:80247770"
+        ],
+        "regions.endAt": [
+          "miyoushe:80247770:image-ocr"
+        ],
+        "regions.startAt": [
+          "miyoushe:80289972",
+          "miyoushe:80279145",
+          "miyoushe:80247770"
+        ]
+      },
+      "note": "recordedAt is journal observation time; not exact Git push time",
+      "publishedV1GeneratedAt": "2026-12-16T10:24:22+08:00",
+      "recordedAt": "2026-12-16T10:24:22+08:00",
+      "sourceRefs": {
+        "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247770.json",
+        "noticePostId": "80247770",
+        "noticeSourceKey": "80247770",
+        "previewFile": "data/derived/genshin/wish-previews/wish-preview_zh-CN_7.3-phase-1.json",
+        "previewPostId": "80279145",
+        "versionUpdateFile": "data/derived/genshin/version-updates/version-update_zh-CN_7.3.json",
+        "versionUpdatePostId": "80289972",
+        "webstaticGachaId": "177c7767baf54237b6d6ccb11866b39abbda8ca0"
+      },
+      "v1Id": "gi-000309"
+    },
+    {
+      "action": "created",
+      "attributionStatus": "matched_candidate",
+      "candidateFile": "data/derived/genshin/v1-candidates/v1-candidate_zh-CN_80247769.json",
+      "candidateSourceKey": "80247769",
+      "fieldSources": {
+        "featured.fiveStar": [
+          "miyoushe:80247769"
+        ],
+        "featured.fourStar": [
+          "miyoushe:80247769"
+        ],
+        "featured.itemId": [
+          "official-item-mapping"
+        ],
+        "gachaTypes.raw": [
+          "webstatic:1859967c3d78c13b0098f796cbc075b851fe8755"
+        ],
+        "gachaTypes.uigf": [
+          "uigf-mapping:character_event_2"
+        ],
+        "gameVersion": [
+          "miyoushe:80289972",
+          "miyoushe:80279145"
+        ],
+        "names.zh-CN": [
+          "miyoushe:80247769"
+        ],
+        "phase": [
+          "miyoushe:80279145"
+        ],
+        "poolType": [
+          "miyoushe:80247769"
+        ],
+        "regions.endAt": [
+          "miyoushe:80247769:image-ocr"
+        ],
+        "regions.startAt": [
+          "miyoushe:80289972",
+          "miyoushe:80279145",
+          "miyoushe:80247769"
+        ]
+      },
+      "note": "recordedAt is journal observation time; not exact Git push time",
+      "publishedV1GeneratedAt": "2026-12-16T10:24:22+08:00",
+      "recordedAt": "2026-12-16T10:24:22+08:00",
+      "sourceRefs": {
+        "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247769.json",
+        "noticePostId": "80247769",
+        "noticeSourceKey": "80247769",
+        "previewFile": "data/derived/genshin/wish-previews/wish-preview_zh-CN_7.3-phase-1.json",
+        "previewPostId": "80279145",
+        "versionUpdateFile": "data/derived/genshin/version-updates/version-update_zh-CN_7.3.json",
+        "versionUpdatePostId": "80289972",
+        "webstaticGachaId": "1859967c3d78c13b0098f796cbc075b851fe8755"
+      },
+      "v1Id": "gi-000310"
+    },
+    {
+      "action": "created",
+      "attributionStatus": "matched_candidate",
+      "candidateFile": "data/derived/genshin/v1-candidates/v1-candidate_zh-CN_80247768.json",
+      "candidateSourceKey": "80247768",
+      "fieldSources": {
+        "fatePointLimit": [
+          "verified-current-project-rule"
+        ],
+        "featured.fiveStar": [
+          "miyoushe:80247768"
+        ],
+        "featured.fourStar": [
+          "miyoushe:80247768"
+        ],
+        "featured.itemId": [
+          "official-item-mapping"
+        ],
+        "gachaTypes.raw": [
+          "webstatic:c441a2e7a02ae210915c3b140c3b9054b9d14f31"
+        ],
+        "gachaTypes.uigf": [
+          "uigf-mapping:weapon_event"
+        ],
+        "gameVersion": [
+          "miyoushe:80289972",
+          "miyoushe:80279145"
+        ],
+        "names.zh-CN": [
+          "miyoushe:80247768"
+        ],
+        "phase": [
+          "miyoushe:80279145"
+        ],
+        "poolType": [
+          "miyoushe:80247768"
+        ],
+        "regions.endAt": [
+          "miyoushe:80247768:image-ocr"
+        ],
+        "regions.startAt": [
+          "miyoushe:80289972",
+          "miyoushe:80279145",
+          "miyoushe:80247768"
+        ]
+      },
+      "note": "recordedAt is journal observation time; not exact Git push time",
+      "publishedV1GeneratedAt": "2026-12-16T10:24:22+08:00",
+      "recordedAt": "2026-12-16T10:24:22+08:00",
+      "sourceRefs": {
+        "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80247768.json",
+        "noticePostId": "80247768",
+        "noticeSourceKey": "80247768",
+        "previewFile": "data/derived/genshin/wish-previews/wish-preview_zh-CN_7.3-phase-1.json",
+        "previewPostId": "80279145",
+        "versionUpdateFile": "data/derived/genshin/version-updates/version-update_zh-CN_7.3.json",
+        "versionUpdatePostId": "80289972",
+        "webstaticGachaId": "c441a2e7a02ae210915c3b140c3b9054b9d14f31"
+      },
+      "v1Id": "gi-000311"
     }
   ],
   "format": "genshin-publication-events-v1"
