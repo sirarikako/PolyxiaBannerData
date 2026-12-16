@@ -92,6 +92,7 @@
   "Master Key": 12433,
   "Forged by the Golden Melody": 12435,
   "Blade of Atonement": 12436,
+  "Blazing Lionfang": 12438,
   "Skyward Pride": 12501,
   "Wolf's Gravestone": 12502,
   "Song of Broken Pines": 12503,
@@ -103,6 +104,7 @@
   "A Thousand Blazing Suns": 12514,
   "Gest of the Mighty Wolf": 12515,
   "A Teaspoon of Transcendence": 12516,
+  "Torrents of Spring": 12517,
   "Beginner's Protector": 13101,
   "Iron Point": 13201,
   "White Tassel": 13301,
@@ -252,6 +254,7 @@
   "Astral Vulture's Crimson Plumage": 15514,
   "The Daybreak Chronicles": 15515,
   "Golden Frostbound Oath": 15516,
+  "Silverdawn": 15517,
   "Kamisato Ayaka": 10000002,
   "Jean": 10000003,
   "Traveler": 10000005,
@@ -375,6 +378,8 @@
   "Valeriy": 10000137,
   "Vodyanitsa": 10000140,
   "Vesna": 10000143,
+  "Danica": 10000147,
   "Alyosha": 10000148,
+  "Anastasya": 10000149,
   "Odette": 10000150
 }
