@@ -26,7 +26,7 @@
         "79660855",
         "79660853"
       ],
-      "lastCheckedAt": "2026-12-16T10:23:23+08:00",
+      "lastCheckedAt": "2026-12-16T10:33:13+08:00",
       "initializedOnly": false
     },
     "3": {
@@ -52,7 +52,7 @@
         "80025849",
         "79997576"
       ],
-      "lastCheckedAt": "2026-12-16T10:23:25+08:00",
+      "lastCheckedAt": "2026-12-16T10:33:15+08:00",
       "initializedOnly": false
     }
   },
@@ -687,7 +687,7 @@
       "completedAt": "2026-12-16T10:23:44+08:00"
     }
   },
-  "updatedAt": "2026-12-16T10:23:44+08:00",
+  "updatedAt": "2026-12-16T10:33:15+08:00",
   "unrecognized": {},
   "pairingSince": "2026-10-31"
 }

@@ -10,7 +10,7 @@
   "bannerName": "奉星执仪",
   "poolType": "character_event_2",
   "variant": null,
-  "existingV1Id": null,
+  "existingV1Id": "gi-000310",
   "v1Draft": {
     "gameVersion": "7.3",
     "phase": 1,
