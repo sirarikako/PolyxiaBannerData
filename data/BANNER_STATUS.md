@@ -13,12 +13,12 @@
 
 | 游戏 | 检查卡池数 | 欠缺卡池数 | 欠缺项数 |
 | --- | ---: | ---: | ---: |
-| 原神 | 310 | 0 | 0 |
+| 原神 | 313 | 3 | 4 |
 | 星铁 | 302 | 0 | 0 |
 
 | 欠缺字段 | 原神 | 星铁 |
 | --- | ---: | ---: |
-| `itemId` | 0 | 0 |
+| `itemId` | 4 | 0 |
 | `gachaTypes.raw` | 0 | 0 |
 | `gachaTypes.uigf` | 0 | 0 |
 | `gachaIds` | 不适用 | 0 |
@@ -32,7 +32,13 @@
 | `variant` | 0 | 不适用 |
 | `fatePointLimit` | 0 | 不适用 |
 
-✅ 未发现需要补齐的 V1 字段。
+### 欠缺明细
+
+| 游戏 | 版本 | 期 | 卡池 ID | 卡池名称 | 欠缺字段及详情 |
+| --- | --- | --- | --- | --- | --- |
+| 原神 | 7.3 | 1 | [gi-000309](../public/v1/genshin.json) | 极夜初晓时 | `itemId`：五星：安娜丝塔夏 |
+| 原神 | 7.3 | 1 | [gi-000310](../public/v1/genshin.json) | 奉星执仪 | `itemId`：五星：达妮卡 |
+| 原神 | 7.3 | 1 | [gi-000311](../public/v1/genshin.json) | 神铸赋形 | `itemId`：五星：银昼；`itemId`：五星：春潮 |
 
 常驻、新手池不检查版本和期数；常驻、新手及长期联动池允许结束时间为空；无固定 UP 的空数组、命定值 0、可选图片与未核实翻译不视为欠缺。
 
@@ -40,7 +46,7 @@
 
 | 版本 | 期 | 版本更新公告 | 卡池预告 | 角色池公告 | 武器/光锥公告 | 候选 | V1 | 提示 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 7.3 | 1 | — | ✅ [1篇](../data/derived/genshin/wish-previews/wish-preview_zh-CN_7.3-phase-1.json) · 角2/武2 | ✅ [2篇](../data/derived/genshin/wish-notices) · 安娜丝塔夏、达妮卡 | ✅ [1篇](../data/derived/genshin/wish-notices/wish-notice_zh-CN_80247768.json) · 春潮、银昼 | — | — | ⚠️ 尚未进入正式V1 |
+| 7.3 | 1 | ✅ [已解析](../data/derived/genshin/version-updates/version-update_zh-CN_7.3.json) | ✅ [1篇](../data/derived/genshin/wish-previews/wish-preview_zh-CN_7.3-phase-1.json) · 角2/武2 | ✅ [2篇](../data/derived/genshin/wish-notices) · 安娜丝塔夏、达妮卡 | ✅ [1篇](../data/derived/genshin/wish-notices/wish-notice_zh-CN_80247768.json) · 春潮、银昼 | ✅ [3池](../data/derived/genshin/v1-candidates) | ✅ [3池](../public/v1/genshin.json) | — |
 | 7.2 | 2 | ✅ [已解析](../data/derived/genshin/version-updates/version-update_zh-CN_7.2.json) | ✅ [1篇](../data/derived/genshin/wish-previews/wish-preview_zh-CN_7.2-phase-2.json) · 角2/武2 | ✅ [2篇](../data/derived/genshin/wish-notices) · 兹白、莉奈娅 | ✅ [1篇](../data/derived/genshin/wish-notices/wish-notice_zh-CN_79660853.json) · 朏魄含光、霜结的誓金枝 | ✅ [4池](../data/derived/genshin/v1-candidates) | ✅ [4池](../public/v1/genshin.json) | — |
 | 7.2 | 1 | ✅ [已解析](../data/derived/genshin/version-updates/version-update_zh-CN_7.2.json) | ✅ [1篇](../data/derived/genshin/wish-previews/wish-preview_zh-CN_7.2-phase-1.json) · 角2/武2 | ✅ [2篇](../data/derived/genshin/wish-notices) · 米提亚、芙宁娜 | ✅ [1篇](../data/derived/genshin/wish-notices/wish-notice_zh-CN_79287289.json) · 秘星典谕、静水流涌之辉 | ✅ [3池](../data/derived/genshin/v1-candidates) | ✅ [3池](../public/v1/genshin.json) | — |
 | 7.1 | 2 | ✅ [已解析](../data/derived/genshin/version-updates/version-update_zh-CN_7.1.json) | ✅ [1篇](../data/derived/genshin/wish-previews/wish-preview_zh-CN_7.1-phase-2.json) · 角2/武2 | ✅ [2篇](../data/derived/genshin/wish-notices) · 丝柯克、爱可菲 | ✅ [1篇](../data/derived/genshin/wish-notices/wish-notice_zh-CN_78782593.json) · 苍耀、香韵奏者 | ✅ [3池](../data/derived/genshin/v1-candidates) | ✅ [3池](../public/v1/genshin.json) | — |
