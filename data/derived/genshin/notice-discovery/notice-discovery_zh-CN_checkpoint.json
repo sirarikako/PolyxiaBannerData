@@ -26,7 +26,7 @@
         "80025851",
         "79836279"
       ],
-      "lastCheckedAt": "2026-12-22T22:09:22+08:00",
+      "lastCheckedAt": "2026-12-22T22:28:32+08:00",
       "initializedOnly": false
     },
     "3": {
@@ -52,7 +52,7 @@
         "80161072",
         "80153032"
       ],
-      "lastCheckedAt": "2026-12-22T22:09:28+08:00",
+      "lastCheckedAt": "2026-12-22T22:28:33+08:00",
       "initializedOnly": false
     }
   },
@@ -687,7 +687,7 @@
       "completedAt": "2026-12-16T10:23:44+08:00"
     }
   },
-  "updatedAt": "2026-12-22T22:09:28+08:00",
+  "updatedAt": "2026-12-22T22:28:33+08:00",
   "unrecognized": {},
   "pairingSince": "2026-10-31"
 }
