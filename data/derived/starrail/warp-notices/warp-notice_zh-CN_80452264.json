@@ -1,0 +1,162 @@
+{
+  "format": "starrail-warp-notice-v1",
+  "game": "starrail",
+  "locale": "zh-CN",
+  "version": "4.8",
+  "phase": 1,
+  "banners": [
+    {
+      "bannerName": "深海勿扰",
+      "poolType": "character_event",
+      "featured": {
+        "fiveStar": [
+          "艾莲"
+        ],
+        "fourStar": [
+          "娜塔莎",
+          "佩拉",
+          "寒鸦"
+        ]
+      },
+      "time": {
+        "startAt": "2026-12-23T06:00:00+08:00",
+        "endAt": "2027-02-01T04:00:00+08:00",
+        "startDate": null,
+        "startRaw": "2026/12/23 4.8版本更新后",
+        "endRaw": "2027/02/01 03:59",
+        "startCondition": "after_version_update",
+        "startDerived": true,
+        "endRule": "inclusive_last_minute"
+      }
+    },
+    {
+      "bannerName": "流光定影•雨天请勿排班",
+      "poolType": "light_cone_event",
+      "featured": {
+        "fiveStar": [
+          "雨天请勿排班"
+        ],
+        "fourStar": [
+          "别让世界静下来",
+          "决心如汗珠般闪耀",
+          "两个人的演唱会"
+        ]
+      },
+      "time": {
+        "startAt": "2026-12-23T06:00:00+08:00",
+        "endAt": "2027-02-01T04:00:00+08:00",
+        "startDate": null,
+        "startRaw": "2026/12/23 4.8版本更新后",
+        "endRaw": "2027/02/01 03:59",
+        "startCondition": "after_version_update",
+        "startDerived": true,
+        "endRule": "inclusive_last_minute"
+      }
+    },
+    {
+      "bannerName": "芳华绝耀",
+      "poolType": "character_event",
+      "featured": {
+        "fiveStar": [
+          "耀嘉音"
+        ],
+        "fourStar": [
+          "娜塔莎",
+          "佩拉",
+          "寒鸦"
+        ]
+      },
+      "time": {
+        "startAt": "2026-12-23T06:00:00+08:00",
+        "endAt": "2027-02-01T04:00:00+08:00",
+        "startDate": null,
+        "startRaw": "2026/12/23 4.8版本更新后",
+        "endRaw": "2027/02/01 03:59",
+        "startCondition": "after_version_update",
+        "startDerived": true,
+        "endRule": "inclusive_last_minute"
+      }
+    },
+    {
+      "bannerName": "流光定影•闪亮如她",
+      "poolType": "light_cone_event",
+      "featured": {
+        "fiveStar": [
+          "闪亮如她"
+        ],
+        "fourStar": [
+          "别让世界静下来",
+          "决心如汗珠般闪耀",
+          "两个人的演唱会"
+        ]
+      },
+      "time": {
+        "startAt": "2026-12-23T06:00:00+08:00",
+        "endAt": "2027-02-01T04:00:00+08:00",
+        "startDate": null,
+        "startRaw": "2026/12/23 4.8版本更新后",
+        "endRaw": "2027/02/01 03:59",
+        "startCondition": "after_version_update",
+        "startDerived": true,
+        "endRule": "inclusive_last_minute"
+      }
+    },
+    {
+      "bannerName": "晴音和鸣",
+      "poolType": "character_event",
+      "featured": {
+        "fiveStar": [
+          "知更鸟•晴歌"
+        ],
+        "fourStar": [
+          "娜塔莎",
+          "佩拉",
+          "寒鸦"
+        ]
+      },
+      "time": {
+        "startAt": "2026-12-23T06:00:00+08:00",
+        "endAt": "2027-01-13T12:00:00+08:00",
+        "startDate": null,
+        "startRaw": "2026/12/23 4.8版本更新后",
+        "endRaw": "2027/01/13 11:59",
+        "startCondition": "after_version_update",
+        "startDerived": true,
+        "endRule": "inclusive_last_minute"
+      }
+    },
+    {
+      "bannerName": "溯回忆象•你将起身歌唱",
+      "poolType": "light_cone_event",
+      "featured": {
+        "fiveStar": [
+          "你将起身歌唱"
+        ],
+        "fourStar": [
+          "别让世界静下来",
+          "决心如汗珠般闪耀",
+          "两个人的演唱会"
+        ]
+      },
+      "time": {
+        "startAt": "2026-12-23T06:00:00+08:00",
+        "endAt": "2027-01-13T12:00:00+08:00",
+        "startDate": null,
+        "startRaw": "2026/12/23 4.8版本更新后",
+        "endRaw": "2027/01/13 11:59",
+        "startCondition": "after_version_update",
+        "startDerived": true,
+        "endRule": "inclusive_last_minute"
+      }
+    }
+  ],
+  "source": {
+    "postId": "80452264",
+    "title": "4.8版本活动跃迁（其一）",
+    "url": "https://www.miyoushe.com/sr/article/80452264"
+  },
+  "review": {
+    "warnings": [],
+    "status": "parsed"
+  }
+}

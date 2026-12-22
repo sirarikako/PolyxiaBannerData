@@ -1,0 +1,83 @@
+{
+  "format": "starrail-v1-candidate-zh-CN-v1",
+  "game": "starrail",
+  "locale": "zh-CN",
+  "version": "4.8",
+  "phase": 1,
+  "poolType": "character_event",
+  "bannerName": "晴音和鸣",
+  "sourceKey": "80452264-af7ebf3bd3ae",
+  "status": "ready_candidate",
+  "issues": [],
+  "publishedDifferences": [],
+  "existingId": null,
+  "sources": [
+    "data/derived/starrail/warp-notices/warp-notice_zh-CN_80452264.json"
+  ],
+  "manualFilled": [],
+  "manualRecovery": false,
+  "v1Draft": {
+    "gameVersion": "4.8",
+    "phase": 1,
+    "category": "character",
+    "poolType": "character_event",
+    "names": {
+      "zh-CN": "晴音和鸣"
+    },
+    "gachaTypes": {
+      "raw": [
+        "11"
+      ],
+      "uigf": [
+        "11"
+      ]
+    },
+    "featured": {
+      "fiveStar": [
+        {
+          "itemId": "1512",
+          "type": "character",
+          "names": {
+            "zh-CN": "知更鸟•晴歌"
+          }
+        }
+      ],
+      "fourStar": [
+        {
+          "itemId": "1105",
+          "type": "character",
+          "names": {
+            "zh-CN": "娜塔莎"
+          }
+        },
+        {
+          "itemId": "1106",
+          "type": "character",
+          "names": {
+            "zh-CN": "佩拉"
+          }
+        },
+        {
+          "itemId": "1215",
+          "type": "character",
+          "names": {
+            "zh-CN": "寒鸦"
+          }
+        }
+      ]
+    },
+    "regions": [
+      {
+        "server": "cn_official",
+        "startAt": "2026-12-23T06:00:00+08:00",
+        "endAt": "2027-01-13T12:00:00+08:00"
+      }
+    ],
+    "sources": [
+      {
+        "provider": "miyoushe",
+        "url": "https://www.miyoushe.com/sr/article/80452264"
+      }
+    ]
+  }
+}
