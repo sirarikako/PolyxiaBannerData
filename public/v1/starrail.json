@@ -21443,9 +21443,399 @@
       "gachaIds": [
         "3146"
       ]
+    },
+    {
+      "gameVersion": "4.8",
+      "phase": 1,
+      "category": "character",
+      "poolType": "character_event",
+      "names": {
+        "zh-CN": "晴音和鸣"
+      },
+      "gachaTypes": {
+        "raw": [
+          "11"
+        ],
+        "uigf": [
+          "11"
+        ]
+      },
+      "featured": {
+        "fiveStar": [
+          {
+            "itemId": "1512",
+            "type": "character",
+            "names": {
+              "zh-CN": "知更鸟•晴歌"
+            }
+          }
+        ],
+        "fourStar": [
+          {
+            "itemId": "1105",
+            "type": "character",
+            "names": {
+              "zh-CN": "娜塔莎"
+            }
+          },
+          {
+            "itemId": "1106",
+            "type": "character",
+            "names": {
+              "zh-CN": "佩拉"
+            }
+          },
+          {
+            "itemId": "1215",
+            "type": "character",
+            "names": {
+              "zh-CN": "寒鸦"
+            }
+          }
+        ]
+      },
+      "regions": [
+        {
+          "server": "cn_official",
+          "startAt": "2026-12-23T06:00:00+08:00",
+          "endAt": "2027-01-13T12:00:00+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/sr/article/80452264"
+        }
+      ],
+      "id": "hsr-000293"
+    },
+    {
+      "gameVersion": "4.8",
+      "phase": 1,
+      "category": "character",
+      "poolType": "character_event",
+      "names": {
+        "zh-CN": "深海勿扰"
+      },
+      "gachaTypes": {
+        "raw": [
+          "11"
+        ],
+        "uigf": [
+          "11"
+        ]
+      },
+      "featured": {
+        "fiveStar": [
+          {
+            "itemId": null,
+            "type": "character",
+            "names": {
+              "zh-CN": "艾莲"
+            }
+          }
+        ],
+        "fourStar": [
+          {
+            "itemId": "1105",
+            "type": "character",
+            "names": {
+              "zh-CN": "娜塔莎"
+            }
+          },
+          {
+            "itemId": "1106",
+            "type": "character",
+            "names": {
+              "zh-CN": "佩拉"
+            }
+          },
+          {
+            "itemId": "1215",
+            "type": "character",
+            "names": {
+              "zh-CN": "寒鸦"
+            }
+          }
+        ]
+      },
+      "regions": [
+        {
+          "server": "cn_official",
+          "startAt": "2026-12-23T06:00:00+08:00",
+          "endAt": "2027-02-01T04:00:00+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/sr/article/80452264"
+        }
+      ],
+      "id": "hsr-000294"
+    },
+    {
+      "gameVersion": "4.8",
+      "phase": 1,
+      "category": "character",
+      "poolType": "character_event",
+      "names": {
+        "zh-CN": "芳华绝耀"
+      },
+      "gachaTypes": {
+        "raw": [
+          "11"
+        ],
+        "uigf": [
+          "11"
+        ]
+      },
+      "featured": {
+        "fiveStar": [
+          {
+            "itemId": null,
+            "type": "character",
+            "names": {
+              "zh-CN": "耀嘉音"
+            }
+          }
+        ],
+        "fourStar": [
+          {
+            "itemId": "1105",
+            "type": "character",
+            "names": {
+              "zh-CN": "娜塔莎"
+            }
+          },
+          {
+            "itemId": "1106",
+            "type": "character",
+            "names": {
+              "zh-CN": "佩拉"
+            }
+          },
+          {
+            "itemId": "1215",
+            "type": "character",
+            "names": {
+              "zh-CN": "寒鸦"
+            }
+          }
+        ]
+      },
+      "regions": [
+        {
+          "server": "cn_official",
+          "startAt": "2026-12-23T06:00:00+08:00",
+          "endAt": "2027-02-01T04:00:00+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/sr/article/80452264"
+        }
+      ],
+      "id": "hsr-000295"
+    },
+    {
+      "gameVersion": "4.8",
+      "phase": 1,
+      "category": "light_cone",
+      "poolType": "light_cone_event",
+      "names": {
+        "zh-CN": "流光定影•闪亮如她"
+      },
+      "gachaTypes": {
+        "raw": [
+          "12"
+        ],
+        "uigf": [
+          "12"
+        ]
+      },
+      "featured": {
+        "fiveStar": [
+          {
+            "itemId": null,
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "闪亮如她"
+            }
+          }
+        ],
+        "fourStar": [
+          {
+            "itemId": "21013",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "别让世界静下来"
+            }
+          },
+          {
+            "itemId": "21015",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "决心如汗珠般闪耀"
+            }
+          },
+          {
+            "itemId": "21043",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "两个人的演唱会"
+            }
+          }
+        ]
+      },
+      "regions": [
+        {
+          "server": "cn_official",
+          "startAt": "2026-12-23T06:00:00+08:00",
+          "endAt": "2027-02-01T04:00:00+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/sr/article/80452264"
+        }
+      ],
+      "id": "hsr-000296"
+    },
+    {
+      "gameVersion": "4.8",
+      "phase": 1,
+      "category": "light_cone",
+      "poolType": "light_cone_event",
+      "names": {
+        "zh-CN": "流光定影•雨天请勿排班"
+      },
+      "gachaTypes": {
+        "raw": [
+          "12"
+        ],
+        "uigf": [
+          "12"
+        ]
+      },
+      "featured": {
+        "fiveStar": [
+          {
+            "itemId": null,
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "雨天请勿排班"
+            }
+          }
+        ],
+        "fourStar": [
+          {
+            "itemId": "21013",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "别让世界静下来"
+            }
+          },
+          {
+            "itemId": "21015",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "决心如汗珠般闪耀"
+            }
+          },
+          {
+            "itemId": "21043",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "两个人的演唱会"
+            }
+          }
+        ]
+      },
+      "regions": [
+        {
+          "server": "cn_official",
+          "startAt": "2026-12-23T06:00:00+08:00",
+          "endAt": "2027-02-01T04:00:00+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/sr/article/80452264"
+        }
+      ],
+      "id": "hsr-000297"
+    },
+    {
+      "gameVersion": "4.8",
+      "phase": 1,
+      "category": "light_cone",
+      "poolType": "light_cone_event",
+      "names": {
+        "zh-CN": "溯回忆象•你将起身歌唱"
+      },
+      "gachaTypes": {
+        "raw": [
+          "12"
+        ],
+        "uigf": [
+          "12"
+        ]
+      },
+      "featured": {
+        "fiveStar": [
+          {
+            "itemId": "23063",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "你将起身歌唱"
+            }
+          }
+        ],
+        "fourStar": [
+          {
+            "itemId": "21013",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "别让世界静下来"
+            }
+          },
+          {
+            "itemId": "21015",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "决心如汗珠般闪耀"
+            }
+          },
+          {
+            "itemId": "21043",
+            "type": "light_cone",
+            "names": {
+              "zh-CN": "两个人的演唱会"
+            }
+          }
+        ]
+      },
+      "regions": [
+        {
+          "server": "cn_official",
+          "startAt": "2026-12-23T06:00:00+08:00",
+          "endAt": "2027-01-13T12:00:00+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "provider": "miyoushe",
+          "url": "https://www.miyoushe.com/sr/article/80452264"
+        }
+      ],
+      "id": "hsr-000298"
     }
   ],
   "game": "starrail",
-  "generatedAt": "2026-12-01T14:20:28+08:00",
+  "generatedAt": "2026-12-22T15:31:25+08:00",
   "schemaVersion": 1
 }
