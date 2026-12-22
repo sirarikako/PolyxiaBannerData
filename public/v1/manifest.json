@@ -6,11 +6,11 @@
       "sha256": "c02dab818c562242ab98a02e5526a7a83b13649cad61a44cdd29c8a99a1393d4"
     },
     "starrail": {
-      "bannerCount": 302,
+      "bannerCount": 308,
       "path": "starrail.json",
-      "sha256": "b1168bc6a8199d706f44c93ab9722b052bb6a36badb19ff1a266eeb8b8924b09"
+      "sha256": "ebcc7a750e5fb5dc194fdb861d7e824253d1ae55f0d04423344bbb084a9e0346"
     }
   },
-  "generatedAt": "2026-12-16T20:02:35+08:00",
+  "generatedAt": "2026-12-22T15:31:42+08:00",
   "schemaVersion": 1
 }
