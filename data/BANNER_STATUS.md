@@ -14,14 +14,14 @@
 | 游戏 | 检查卡池数 | 欠缺卡池数 | 欠缺项数 |
 | --- | ---: | ---: | ---: |
 | 原神 | 313 | 0 | 0 |
-| 星铁 | 302 | 0 | 0 |
+| 星铁 | 308 | 6 | 10 |
 
 | 欠缺字段 | 原神 | 星铁 |
 | --- | ---: | ---: |
-| `itemId` | 0 | 0 |
+| `itemId` | 0 | 4 |
 | `gachaTypes.raw` | 0 | 0 |
 | `gachaTypes.uigf` | 0 | 0 |
-| `gachaIds` | 不适用 | 0 |
+| `gachaIds` | 不适用 | 6 |
 | `featured.fiveStar` | 0 | 0 |
 | `featured.fourStar` | 0 | 0 |
 | `gameVersion` | 0 | 0 |
@@ -32,7 +32,16 @@
 | `variant` | 0 | 不适用 |
 | `fatePointLimit` | 0 | 不适用 |
 
-✅ 未发现需要补齐的 V1 字段。
+### 欠缺明细
+
+| 游戏 | 版本 | 期 | 卡池 ID | 卡池名称 | 欠缺字段及详情 |
+| --- | --- | --- | --- | --- | --- |
+| 星铁 | 4.8 | 1 | [hsr-000293](../public/v1/starrail.json) | 晴音和鸣 | `gachaIds`：未取得完整官方卡池 ID |
+| 星铁 | 4.8 | 1 | [hsr-000294](../public/v1/starrail.json) | 深海勿扰 | `gachaIds`：未取得完整官方卡池 ID；`itemId`：五星：艾莲 |
+| 星铁 | 4.8 | 1 | [hsr-000295](../public/v1/starrail.json) | 芳华绝耀 | `gachaIds`：未取得完整官方卡池 ID；`itemId`：五星：耀嘉音 |
+| 星铁 | 4.8 | 1 | [hsr-000296](../public/v1/starrail.json) | 流光定影•闪亮如她 | `gachaIds`：未取得完整官方卡池 ID；`itemId`：五星：闪亮如她 |
+| 星铁 | 4.8 | 1 | [hsr-000297](../public/v1/starrail.json) | 流光定影•雨天请勿排班 | `gachaIds`：未取得完整官方卡池 ID；`itemId`：五星：雨天请勿排班 |
+| 星铁 | 4.8 | 1 | [hsr-000298](../public/v1/starrail.json) | 溯回忆象•你将起身歌唱 | `gachaIds`：未取得完整官方卡池 ID |
 
 常驻、新手池不检查版本和期数；常驻、新手及长期联动池允许结束时间为空；无固定 UP 的空数组、命定值 0、可选图片与未核实翻译不视为欠缺。
 
@@ -163,6 +172,7 @@
 
 | 版本 | 期 | 版本更新公告 | 卡池预告 | 角色池公告 | 武器/光锥公告 | 候选 | V1 | 提示 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 4.8 | 1 | — | 不适用 | ✅ [1篇](../data/derived/starrail/warp-notices/warp-notice_zh-CN_80452264.json) · 知更鸟•晴歌、耀嘉音、艾莲 · 3池 | ✅ [1篇](../data/derived/starrail/warp-notices/warp-notice_zh-CN_80452264.json) · 你将起身歌唱、闪亮如她、雨天请勿排班 · 3池 | ✅ [6池](../data/derived/starrail/v1-readiness/v1-readiness_zh-CN.json) | ✅ [6池](../public/v1/starrail.json) | — |
 | 4.7 | 2 | — | 不适用 | ✅ [1篇](../data/derived/starrail/warp-notices/warp-notice_zh-CN_79878794.json) · 丹恒•饮月、景元、黄泉 · 3池 | ✅ [1篇](../data/derived/starrail/warp-notices/warp-notice_zh-CN_79878794.json) · 拂晓之前、比阳光更明亮的、行于流逝的岸 · 3池 | ✅ [6池](../data/derived/starrail/v1-readiness/v1-readiness_zh-CN.json) | ✅ [6池](../public/v1/starrail.json) | — |
 | 4.7 | 1 | — | 不适用 | ✅ [2篇](../data/derived/starrail/warp-notices) · 星神★阿哈、火花、爻光 等4个 · 5池 | ✅ [2篇](../data/derived/starrail/warp-notices) · 当她决定看见、当第一声『阿哈』响起、欢迎来到银河城 等4个 · 5池 | ✅ [10池](../data/derived/starrail/v1-readiness/v1-readiness_zh-CN.json) | ✅ [8池](../public/v1/starrail.json) | — |
 | 4.6 | 2 | — | 不适用 | ✅ [1篇](../data/derived/starrail/warp-notices/warp-notice_zh-CN_79023863.json) · 千冶•刃 · 1池 | ✅ [1篇](../data/derived/starrail/warp-notices/warp-notice_zh-CN_79023863.json) · 灼尽炼狱的新骸 · 1池 | ✅ [2池](../data/derived/starrail/v1-readiness/v1-readiness_zh-CN.json) | ✅ [2池](../public/v1/starrail.json) | — |
@@ -182,13 +192,13 @@
 | 3.8 | 3 | — | 不适用 | — | — | — | ✅ [4池](../public/v1/starrail.json) | — |
 | 3.8 | 2 | — | 不适用 | — | — | — | ✅ [4池](../public/v1/starrail.json) | — |
 | 3.8 | 1 | — | 不适用 | — | — | — | ✅ [4池](../public/v1/starrail.json) | — |
-| 3.7 | 2 | — | 不适用 | — | — | — | ✅ [6池](../public/v1/starrail.json) | — |
-| 3.7 | 1 | — | 不适用 | — | — | — | ✅ [8池](../public/v1/starrail.json) | — |
 
-<details><summary>展开历史版本（另 22 个版本）</summary>
+<details><summary>展开历史版本（另 23 个版本）</summary>
 
 | 版本 | 期 | 版本更新公告 | 卡池预告 | 角色池公告 | 武器/光锥公告 | 候选 | V1 | 提示 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 3.7 | 2 | — | 不适用 | — | — | — | ✅ [6池](../public/v1/starrail.json) | — |
+| 3.7 | 1 | — | 不适用 | — | — | — | ✅ [8池](../public/v1/starrail.json) | — |
 | 3.6 | 2 | — | 不适用 | — | — | — | ✅ [4池](../public/v1/starrail.json) | — |
 | 3.6 | 1 | — | 不适用 | — | — | — | ✅ [4池](../public/v1/starrail.json) | — |
 | 3.5 | 2 | — | 不适用 | — | — | — | ✅ [4池](../public/v1/starrail.json) | — |
