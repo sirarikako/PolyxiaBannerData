@@ -1,0 +1,17 @@
+{
+  "format": "starrail-version-update-v1",
+  "game": "starrail",
+  "locale": "zh-CN",
+  "version": "4.8",
+  "maintenance": {
+    "startAt": "2026-12-23T06:00:00+08:00"
+  },
+  "source": {
+    "postId": "80465121",
+    "title": "4.8版本「来自胶卷的旅客」版本更新说明",
+    "url": "https://www.miyoushe.com/sr/article/80465121"
+  },
+  "review": {
+    "warnings": []
+  }
+}

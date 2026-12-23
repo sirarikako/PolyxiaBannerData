@@ -1785,7 +1785,7 @@
         "featured": {
           "fiveStar": [
             {
-              "itemId": null,
+              "itemId": "1514",
               "type": "character",
               "names": {
                 "zh-CN": "艾莲"
@@ -1868,7 +1868,7 @@
         "featured": {
           "fiveStar": [
             {
-              "itemId": null,
+              "itemId": "1515",
               "type": "character",
               "names": {
                 "zh-CN": "耀嘉音"
@@ -1951,7 +1951,7 @@
         "featured": {
           "fiveStar": [
             {
-              "itemId": null,
+              "itemId": "23067",
               "type": "light_cone",
               "names": {
                 "zh-CN": "闪亮如她"
@@ -2034,7 +2034,7 @@
         "featured": {
           "fiveStar": [
             {
-              "itemId": null,
+              "itemId": "23066",
               "type": "light_cone",
               "names": {
                 "zh-CN": "雨天请勿排班"
