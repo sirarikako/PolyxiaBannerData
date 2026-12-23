@@ -21507,7 +21507,10 @@
           "url": "https://www.miyoushe.com/sr/article/80452264"
         }
       ],
-      "id": "hsr-000293"
+      "id": "hsr-000293",
+      "gachaIds": [
+        "2151"
+      ]
     },
     {
       "gameVersion": "4.8",
@@ -21528,7 +21531,7 @@
       "featured": {
         "fiveStar": [
           {
-            "itemId": null,
+            "itemId": "1514",
             "type": "character",
             "names": {
               "zh-CN": "艾莲"
@@ -21572,7 +21575,10 @@
           "url": "https://www.miyoushe.com/sr/article/80452264"
         }
       ],
-      "id": "hsr-000294"
+      "id": "hsr-000294",
+      "gachaIds": [
+        "2149"
+      ]
     },
     {
       "gameVersion": "4.8",
@@ -21593,7 +21599,7 @@
       "featured": {
         "fiveStar": [
           {
-            "itemId": null,
+            "itemId": "1515",
             "type": "character",
             "names": {
               "zh-CN": "耀嘉音"
@@ -21637,7 +21643,10 @@
           "url": "https://www.miyoushe.com/sr/article/80452264"
         }
       ],
-      "id": "hsr-000295"
+      "id": "hsr-000295",
+      "gachaIds": [
+        "2150"
+      ]
     },
     {
       "gameVersion": "4.8",
@@ -21658,7 +21667,7 @@
       "featured": {
         "fiveStar": [
           {
-            "itemId": null,
+            "itemId": "23067",
             "type": "light_cone",
             "names": {
               "zh-CN": "闪亮如她"
@@ -21702,7 +21711,10 @@
           "url": "https://www.miyoushe.com/sr/article/80452264"
         }
       ],
-      "id": "hsr-000296"
+      "id": "hsr-000296",
+      "gachaIds": [
+        "3150"
+      ]
     },
     {
       "gameVersion": "4.8",
@@ -21723,7 +21735,7 @@
       "featured": {
         "fiveStar": [
           {
-            "itemId": null,
+            "itemId": "23066",
             "type": "light_cone",
             "names": {
               "zh-CN": "雨天请勿排班"
@@ -21767,7 +21779,10 @@
           "url": "https://www.miyoushe.com/sr/article/80452264"
         }
       ],
-      "id": "hsr-000297"
+      "id": "hsr-000297",
+      "gachaIds": [
+        "3149"
+      ]
     },
     {
       "gameVersion": "4.8",
@@ -21832,10 +21847,13 @@
           "url": "https://www.miyoushe.com/sr/article/80452264"
         }
       ],
-      "id": "hsr-000298"
+      "id": "hsr-000298",
+      "gachaIds": [
+        "3151"
+      ]
     }
   ],
   "game": "starrail",
-  "generatedAt": "2026-12-22T15:31:25+08:00",
+  "generatedAt": "2026-12-23T10:01:35+08:00",
   "schemaVersion": 1
 }
