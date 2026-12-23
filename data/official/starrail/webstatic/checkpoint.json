@@ -91,6 +91,19 @@
       "gachaType": 11,
       "title": "铭心之萃 • 景元"
     },
+    "7504b2e0b46881a89abab0355989fa37b0566fc6": {
+      "beginTime": "2026-12-23 06:30:00",
+      "detailChangedAt": "2026-12-23T10:02:50+08:00",
+      "detailFirstSeenAt": "2026-12-23T10:02:50+08:00",
+      "detailPath": "data/official/starrail/webstatic/details/7504b2e0b46881a89abab0355989fa37b0566fc6.json",
+      "detailReadyAt": "2026-12-23T10:02:50+08:00",
+      "detailSha256": "4cb2baed85fbe78c8ab1b8326ee600b7717ed4cefa3993fdaf5b2c1b92c471ba",
+      "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hkrpg/prod_gf_cn/7504b2e0b46881a89abab0355989fa37b0566fc6/zh-cn.json",
+      "endTime": "2027-02-01 03:59:59",
+      "firstSeenAt": "2026-12-23T10:02:50+08:00",
+      "gachaType": 12,
+      "title": "流光定影"
+    },
     "83396ce3b20bcf121862e3b66a33d28f6e945acc": {
       "beginTime": "2026-07-24 12:00:00",
       "detailChangedAt": "2026-11-15T12:37:24+08:00",
@@ -116,6 +129,19 @@
       "firstSeenAt": "2026-11-15T12:37:24+08:00",
       "gachaType": 11,
       "title": "铭心之萃 • 火花"
+    },
+    "8e697dde8e7e9475e12986d36ce9a2203f3c1335": {
+      "beginTime": "2026-12-23 06:30:00",
+      "detailChangedAt": "2026-12-23T10:02:50+08:00",
+      "detailFirstSeenAt": "2026-12-23T10:02:50+08:00",
+      "detailPath": "data/official/starrail/webstatic/details/8e697dde8e7e9475e12986d36ce9a2203f3c1335.json",
+      "detailReadyAt": "2026-12-23T10:02:50+08:00",
+      "detailSha256": "eb7ce205e2a2cc16f9cd4cbb6512a0e9152d50041086ffe99cda352e487837dc",
+      "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hkrpg/prod_gf_cn/8e697dde8e7e9475e12986d36ce9a2203f3c1335/zh-cn.json",
+      "endTime": "2027-01-13 11:59:00",
+      "firstSeenAt": "2026-12-23T10:02:50+08:00",
+      "gachaType": 12,
+      "title": "溯回忆象"
     },
     "92d9ade0ec396252823b0ac911fd9e583ec162d0": {
       "beginTime": "2026-11-11 06:30:00",
@@ -143,6 +169,19 @@
       "gachaType": 21,
       "title": "此身剑所天成"
     },
+    "9c38f56c896741d567317439e55c5589a3499dbc": {
+      "beginTime": "2026-12-23 06:30:00",
+      "detailChangedAt": "2026-12-23T10:02:50+08:00",
+      "detailFirstSeenAt": "2026-12-23T10:02:50+08:00",
+      "detailPath": "data/official/starrail/webstatic/details/9c38f56c896741d567317439e55c5589a3499dbc.json",
+      "detailReadyAt": "2026-12-23T10:02:50+08:00",
+      "detailSha256": "b41097493ffef22cff221d8bd79250e64be357f75e0e0409f7260c942c69155a",
+      "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hkrpg/prod_gf_cn/9c38f56c896741d567317439e55c5589a3499dbc/zh-cn.json",
+      "endTime": "2027-01-13 11:59:00",
+      "firstSeenAt": "2026-12-23T10:02:50+08:00",
+      "gachaType": 11,
+      "title": "晴音和鸣"
+    },
     "9edb648dd0096c348f363982c4356c590b8d0c66": {
       "beginTime": "2026-07-24 12:00:00",
       "detailChangedAt": "2026-11-15T12:37:24+08:00",
@@ -168,6 +207,19 @@
       "firstSeenAt": "2026-11-15T12:37:24+08:00",
       "gachaType": 21,
       "title": "圣剑辉烈之誓"
+    },
+    "a32f26f8349d31f8a2e0f11bea5fc6d0aeda0da3": {
+      "beginTime": "2026-12-23 06:30:00",
+      "detailChangedAt": "2026-12-23T10:02:50+08:00",
+      "detailFirstSeenAt": "2026-12-23T10:02:50+08:00",
+      "detailPath": "data/official/starrail/webstatic/details/a32f26f8349d31f8a2e0f11bea5fc6d0aeda0da3.json",
+      "detailReadyAt": "2026-12-23T10:02:50+08:00",
+      "detailSha256": "d9cf6e348ac904ba51be32481460dd93576c9200ce25179f40515931dfb5df54",
+      "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hkrpg/prod_gf_cn/a32f26f8349d31f8a2e0f11bea5fc6d0aeda0da3/zh-cn.json",
+      "endTime": "2027-02-01 03:59:59",
+      "firstSeenAt": "2026-12-23T10:02:50+08:00",
+      "gachaType": 12,
+      "title": "流光定影"
     },
     "ac13f0c1bd2fffbfda77c5ebb5c279a65fffa12e": {
       "beginTime": "2026-11-11 06:30:00",
@@ -286,6 +338,19 @@
       "gachaType": 22,
       "title": "冬木赤影"
     },
+    "ee52b50f97b3ce5720e5c28bf325edd9d7bfb420": {
+      "beginTime": "2026-12-23 06:30:00",
+      "detailChangedAt": "2026-12-23T10:02:50+08:00",
+      "detailFirstSeenAt": "2026-12-23T10:02:50+08:00",
+      "detailPath": "data/official/starrail/webstatic/details/ee52b50f97b3ce5720e5c28bf325edd9d7bfb420.json",
+      "detailReadyAt": "2026-12-23T10:02:50+08:00",
+      "detailSha256": "a589f4f0b867361caa283ccaa6436d8848f4b1d583f5518a945cfac327c9c75a",
+      "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hkrpg/prod_gf_cn/ee52b50f97b3ce5720e5c28bf325edd9d7bfb420/zh-cn.json",
+      "endTime": "2027-02-01 03:59:59",
+      "firstSeenAt": "2026-12-23T10:02:50+08:00",
+      "gachaType": 11,
+      "title": "芳华绝耀"
+    },
     "ef606936f6702dea210626535cc49747fd9a4036": {
       "beginTime": "2026-12-02 12:00:00",
       "detailChangedAt": "2026-12-02T12:29:23+08:00",
@@ -298,6 +363,19 @@
       "firstSeenAt": "2026-12-02T12:29:23+08:00",
       "gachaType": 12,
       "title": "真意之汇 • 拂晓之前"
+    },
+    "f4f49fe48ccee6a2dfc00a956c659dd16e01977f": {
+      "beginTime": "2026-12-23 06:30:00",
+      "detailChangedAt": "2026-12-23T10:02:50+08:00",
+      "detailFirstSeenAt": "2026-12-23T10:02:50+08:00",
+      "detailPath": "data/official/starrail/webstatic/details/f4f49fe48ccee6a2dfc00a956c659dd16e01977f.json",
+      "detailReadyAt": "2026-12-23T10:02:50+08:00",
+      "detailSha256": "a5ad97cb8a1a7f1a7be01b503211b956fa86a6ef27ce0f701f5fe6b56778551b",
+      "detailUrl": "https://operation-webstatic.mihoyo.com/gacha_info/hkrpg/prod_gf_cn/f4f49fe48ccee6a2dfc00a956c659dd16e01977f/zh-cn.json",
+      "endTime": "2027-02-01 03:59:59",
+      "firstSeenAt": "2026-12-23T10:02:50+08:00",
+      "gachaType": 11,
+      "title": "深海勿扰"
     },
     "febbca1ce95177b94fbdccca354a7d0f7364590a": {
       "beginTime": "2026-12-02 12:00:00",
@@ -315,9 +393,9 @@
   },
   "format": "starrail-webstatic-checkpoint-v1",
   "list": {
-    "changedAt": "2026-12-02T12:29:23+08:00",
+    "changedAt": "2026-12-23T10:02:50+08:00",
     "firstSeenAt": "2026-11-15T12:37:24+08:00",
-    "sha256": "ebc7ae808d172036542bcd95290e745e3fcae4ac7696ff0db1bb57e68d38049e",
+    "sha256": "38d2ef1505ff053e39e528751ae6020d5edc619926f4a79a60abca582c4aa950",
     "url": "https://operation-webstatic.mihoyo.com/gacha_info/hkrpg/prod_gf_cn/gacha/list.json"
   }
 }
