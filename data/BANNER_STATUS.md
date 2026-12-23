@@ -14,14 +14,14 @@
 | 游戏 | 检查卡池数 | 欠缺卡池数 | 欠缺项数 |
 | --- | ---: | ---: | ---: |
 | 原神 | 313 | 0 | 0 |
-| 星铁 | 308 | 6 | 10 |
+| 星铁 | 308 | 0 | 0 |
 
 | 欠缺字段 | 原神 | 星铁 |
 | --- | ---: | ---: |
-| `itemId` | 0 | 4 |
+| `itemId` | 0 | 0 |
 | `gachaTypes.raw` | 0 | 0 |
 | `gachaTypes.uigf` | 0 | 0 |
-| `gachaIds` | 不适用 | 6 |
+| `gachaIds` | 不适用 | 0 |
 | `featured.fiveStar` | 0 | 0 |
 | `featured.fourStar` | 0 | 0 |
 | `gameVersion` | 0 | 0 |
@@ -32,16 +32,7 @@
 | `variant` | 0 | 不适用 |
 | `fatePointLimit` | 0 | 不适用 |
 
-### 欠缺明细
-
-| 游戏 | 版本 | 期 | 卡池 ID | 卡池名称 | 欠缺字段及详情 |
-| --- | --- | --- | --- | --- | --- |
-| 星铁 | 4.8 | 1 | [hsr-000293](../public/v1/starrail.json) | 晴音和鸣 | `gachaIds`：未取得完整官方卡池 ID |
-| 星铁 | 4.8 | 1 | [hsr-000294](../public/v1/starrail.json) | 深海勿扰 | `gachaIds`：未取得完整官方卡池 ID；`itemId`：五星：艾莲 |
-| 星铁 | 4.8 | 1 | [hsr-000295](../public/v1/starrail.json) | 芳华绝耀 | `gachaIds`：未取得完整官方卡池 ID；`itemId`：五星：耀嘉音 |
-| 星铁 | 4.8 | 1 | [hsr-000296](../public/v1/starrail.json) | 流光定影•闪亮如她 | `gachaIds`：未取得完整官方卡池 ID；`itemId`：五星：闪亮如她 |
-| 星铁 | 4.8 | 1 | [hsr-000297](../public/v1/starrail.json) | 流光定影•雨天请勿排班 | `gachaIds`：未取得完整官方卡池 ID；`itemId`：五星：雨天请勿排班 |
-| 星铁 | 4.8 | 1 | [hsr-000298](../public/v1/starrail.json) | 溯回忆象•你将起身歌唱 | `gachaIds`：未取得完整官方卡池 ID |
+✅ 未发现需要补齐的 V1 字段。
 
 常驻、新手池不检查版本和期数；常驻、新手及长期联动池允许结束时间为空；无固定 UP 的空数组、命定值 0、可选图片与未核实翻译不视为欠缺。
 
