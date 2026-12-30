@@ -26,7 +26,7 @@
         "80246603",
         "80246600"
       ],
-      "lastCheckedAt": "2026-12-30T22:25:26+08:00",
+      "lastCheckedAt": "2026-12-30T22:38:01+08:00",
       "initializedOnly": false
     },
     "3": {
@@ -52,7 +52,7 @@
         "80431261",
         "80409123"
       ],
-      "lastCheckedAt": "2026-12-30T22:25:27+08:00",
+      "lastCheckedAt": "2026-12-30T22:38:06+08:00",
       "initializedOnly": false
     }
   },
@@ -687,7 +687,7 @@
       "completedAt": "2026-12-16T10:23:44+08:00"
     }
   },
-  "updatedAt": "2026-12-30T22:25:27+08:00",
+  "updatedAt": "2026-12-30T22:38:06+08:00",
   "unrecognized": {},
   "pairingSince": "2026-10-31"
 }
