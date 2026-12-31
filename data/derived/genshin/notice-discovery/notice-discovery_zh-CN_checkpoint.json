@@ -5,6 +5,10 @@
   "feeds": {
     "1": {
       "anchors": [
+        "80630890",
+        "80630889",
+        "80630888",
+        "80627412",
         "80594281",
         "80479414",
         "80431257",
@@ -20,17 +24,15 @@
         "80247768",
         "80247766",
         "80247765",
-        "80247763",
-        "80247760",
-        "80247756",
-        "80246603",
-        "80246600"
+        "80247763"
       ],
-      "lastCheckedAt": "2026-12-30T22:38:01+08:00",
+      "lastCheckedAt": "2026-12-31T16:06:56+08:00",
       "initializedOnly": false
     },
     "3": {
       "anchors": [
+        "80627417",
+        "80627415",
         "80614352",
         "80610366",
         "80610258",
@@ -48,15 +50,24 @@
         "80455439",
         "80450386",
         "80450330",
-        "80450328",
-        "80431261",
-        "80409123"
+        "80450328"
       ],
-      "lastCheckedAt": "2026-12-30T22:38:06+08:00",
+      "lastCheckedAt": "2026-12-31T16:06:57+08:00",
       "initializedOnly": false
     }
   },
-  "pending": {},
+  "pending": {
+    "80630888": {
+      "kind": "wish_notice",
+      "title": "「炽天的默想曲」祈愿：「喧寂于心·尼可(火)」概率UP！",
+      "feeds": [
+        1
+      ],
+      "discoveredAt": "2026-12-31T16:06:56+08:00",
+      "attempts": 1,
+      "lastError": "图片请求临时失败：<urlopen error timed out>"
+    }
+  },
   "manualReview": {},
   "manualRecovered": {},
   "completed": {
@@ -685,9 +696,21 @@
       "title": "「她所眷爱的世界」7.3版本更新说明",
       "outputFile": "data/derived/genshin/version-updates/version-update_zh-CN_7.3.json",
       "completedAt": "2026-12-16T10:23:44+08:00"
+    },
+    "80630889": {
+      "kind": "wish_notice",
+      "title": "「北风的凯旋歌」祈愿：「北风骑士·法尔伽(风)」概率UP！",
+      "outputFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80630889.json",
+      "completedAt": "2026-12-31T16:10:28+08:00"
+    },
+    "80630890": {
+      "kind": "wish_notice",
+      "title": "神铸赋形：「法器·尘光七谕」「双手剑·狼的武功歌」概率UP！",
+      "outputFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80630890.json",
+      "completedAt": "2026-12-31T16:10:40+08:00"
     }
   },
-  "updatedAt": "2026-12-30T22:38:06+08:00",
+  "updatedAt": "2026-12-31T16:10:40+08:00",
   "unrecognized": {},
   "pairingSince": "2026-10-31"
 }
