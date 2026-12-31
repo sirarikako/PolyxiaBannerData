@@ -2,35 +2,29 @@
   "format": "genshin-notice-discovery-report-v1",
   "game": "genshin",
   "locale": "zh-CN",
-  "startedAt": "2026-12-31T16:06:54+08:00",
+  "startedAt": "2026-12-31T22:37:28+08:00",
   "feeds": {
     "1": {
       "initialized": false,
       "pages": 1,
-      "newPosts": 4,
-      "matched": 3
+      "newPosts": 0,
+      "matched": 0
     },
     "3": {
       "initialized": false,
       "pages": 1,
-      "newPosts": 2,
+      "newPosts": 3,
       "matched": 0
     }
   },
-  "enqueued": 3,
+  "enqueued": 0,
   "succeeded": [
-    "80630889",
-    "80630890"
+    "80630888"
   ],
-  "failed": [
-    {
-      "postId": "80630888",
-      "error": "图片请求临时失败：<urlopen error timed out>"
-    }
-  ],
+  "failed": [],
   "reviewNeeded": [],
-  "pendingCount": 1,
+  "pendingCount": 0,
   "manualReviewCount": 0,
   "unrecognizedCount": 0,
-  "finishedAt": "2026-12-31T16:10:40+08:00"
+  "finishedAt": "2026-12-31T22:37:37+08:00"
 }

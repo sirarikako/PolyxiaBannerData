@@ -1,0 +1,95 @@
+{
+  "format": "genshin-wish-notice-v1",
+  "game": "genshin",
+  "locale": "zh-CN",
+  "noticeType": "wish_notice",
+  "bannerName": "炽天的默想曲",
+  "officialWishType": "角色活动祈愿",
+  "poolType": "character_event",
+  "version": null,
+  "phase": null,
+  "variant": null,
+  "up": {
+    "fiveStarCharacters": [
+      {
+        "name": "尼可",
+        "title": "喧寂于心",
+        "element": "火",
+        "rarity": 5,
+        "limited": true
+      }
+    ],
+    "fourStarCharacters": [
+      {
+        "name": "布伦妮",
+        "title": "稚梦归心",
+        "element": "风",
+        "rarity": 4,
+        "limited": null
+      },
+      {
+        "name": "托马",
+        "title": "渡来介者",
+        "element": "火",
+        "rarity": 4,
+        "limited": null
+      },
+      {
+        "name": "诺艾尔",
+        "title": "未授勋之花",
+        "element": "岩",
+        "rarity": 4,
+        "limited": null
+      }
+    ],
+    "fiveStarWeapons": [],
+    "fourStarWeapons": []
+  },
+  "selectable": null,
+  "time": {
+    "startRaw": "2027/01/05 18:00",
+    "endRaw": "2027/01/26 14:59",
+    "startAt": "2027-01-05T18:00:00+08:00",
+    "endAt": "2027-01-26T14:59:00+08:00",
+    "startCondition": null
+  },
+  "rules": {
+    "limitedNotInStandard": true,
+    "characterEventPityShared": true,
+    "characterTrial": true
+  },
+  "imageUrls": [
+    "https://upload-bbs.miyoushe.com/upload/2026/12/30/75276539/186c0c3d11a782bbbd3b5b72d873e70f_7791734300533424918.png",
+    "https://upload-bbs.miyoushe.com/upload/2026/12/30/75276539/c9c072fc59f1fb0b494642a7ea1f0890_3311731715427766468.png"
+  ],
+  "source": {
+    "postId": "80630888",
+    "title": "「炽天的默想曲」祈愿：「喧寂于心·尼可(火)」概率UP！",
+    "url": "https://www.miyoushe.com/ys/article/80630888",
+    "publishedAt": "2026-12-31T16:00:13+08:00",
+    "updatedAt": "2026-12-31T21:16:08+08:00",
+    "rawFile": "data/announcements/genshin/zh-cn/miyoushe/posts/80630888.json",
+    "textSource": "html"
+  },
+  "review": {
+    "status": "pending_manual_review",
+    "warnings": [],
+    "note": "仅处理指定单篇祈愿公告；若提供临时图片目录则执行本地 OCR，并保留图片 SHA-256 作为证据；未访问其他文章、未匹配 itemId 或推断版本期数，不得直接发布到 v1"
+  },
+  "imageTimeRecognition": {
+    "status": "recognized",
+    "times": {
+      "startRaw": "2027/01/05 18:00",
+      "endRaw": "2027/01/26 14:59",
+      "startAt": "2027-01-05T18:00:00+08:00",
+      "endAt": "2027-01-26T14:59:00+08:00",
+      "startCondition": null,
+      "imageUrl": "https://upload-bbs.miyoushe.com/upload/2026/12/30/75276539/c9c072fc59f1fb0b494642a7ea1f0890_3311731715427766468.png",
+      "imageSha256": "4772e962847fbe013e5f5829a1c03334af495f34ca6fb333de2d564b5c9ead8b",
+      "imageOrdinal": 2,
+      "method": "tesseract-chi_sim+eng"
+    },
+    "imageCount": 2,
+    "warnings": []
+  }
+}

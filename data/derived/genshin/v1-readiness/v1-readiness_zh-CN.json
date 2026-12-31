@@ -6,11 +6,11 @@
   "counts": {
     "versionUpdateFiles": 12,
     "previewFiles": 21,
-    "noticeFiles": 72,
-    "evaluatedNotices": 72,
+    "noticeFiles": 73,
+    "evaluatedNotices": 73,
     "statuses": {
       "ready_candidate": 63,
-      "waiting": 9
+      "waiting": 10
     }
   },
   "sourceErrors": [],
@@ -2515,6 +2515,32 @@
         "opGachaType": 301
       },
       "candidateFile": "data/derived/genshin/v1-candidates/v1-candidate_zh-CN_80247770.json"
+    },
+    {
+      "postId": "80630888",
+      "sourceKey": "80630888",
+      "noticeFile": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80630888.json",
+      "status": "waiting",
+      "issues": [
+        "unmatched_end_time"
+      ],
+      "warnings": [],
+      "version": null,
+      "phase": null,
+      "previewFile": null,
+      "versionUpdateFile": null,
+      "existingV1Id": null,
+      "manualDifferences": [],
+      "blockingDifferences": [],
+      "warningDifferences": [],
+      "manualFilled": [],
+      "manualMatched": [],
+      "manualFile": null,
+      "manualSourceKey": null,
+      "manualIdentity": null,
+      "manualEvidence": null,
+      "recoveredFromRaw": false,
+      "endTimeEvidence": "ocr"
     },
     {
       "postId": "80630889",
