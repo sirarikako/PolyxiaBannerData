@@ -5112,6 +5112,18 @@
       "kind": "version_update",
       "sourcePublishedAt": "2026-12-16T07:00:12+08:00"
     },
+    "miyoushe:80630888": {
+      "availableFields": [
+        "bannerName",
+        "poolType",
+        "time",
+        "up"
+      ],
+      "file": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80630888.json",
+      "firstObservedAt": "2026-12-31T22:38:38+08:00",
+      "kind": "wish_notice",
+      "sourcePublishedAt": "2026-12-31T16:00:13+08:00"
+    },
     "miyoushe:80630889": {
       "availableFields": [
         "bannerName",
