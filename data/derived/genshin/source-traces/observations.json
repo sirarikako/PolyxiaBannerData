@@ -5111,6 +5111,30 @@
       "firstObservedAt": "2026-12-16T10:24:46+08:00",
       "kind": "version_update",
       "sourcePublishedAt": "2026-12-16T07:00:12+08:00"
+    },
+    "miyoushe:80630889": {
+      "availableFields": [
+        "bannerName",
+        "poolType",
+        "time",
+        "up"
+      ],
+      "file": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80630889.json",
+      "firstObservedAt": "2026-12-31T22:14:37+08:00",
+      "kind": "wish_notice",
+      "sourcePublishedAt": "2026-12-31T16:00:14+08:00"
+    },
+    "miyoushe:80630890": {
+      "availableFields": [
+        "bannerName",
+        "poolType",
+        "time",
+        "up"
+      ],
+      "file": "data/derived/genshin/wish-notices/wish-notice_zh-CN_80630890.json",
+      "firstObservedAt": "2026-12-31T22:14:37+08:00",
+      "kind": "wish_notice",
+      "sourcePublishedAt": "2026-12-31T16:00:15+08:00"
     }
   }
 }
